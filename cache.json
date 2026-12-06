@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-05T11:34:02.473Z",
+  "lastUpdate": "2026-12-06T11:25:33.003Z",
   "maps": [
     {
       "number": 1,
@@ -2908,12 +2908,56 @@
     {
       "number": 265,
       "name": "Jump#265",
-      "uid": "9Kvf92nbwvrit2FoKmW9CxdVaIf",
-      "wrHolder": "ollo_25",
-      "wrTime": 16394,
-      "wrDate": "2026-12-01T02:10:06+00:00",
-      "secondHolder": "Sczn.z",
-      "secondTime": 16974,
+      "uid": "_3W6T1EL7EqavPddbZ4ptN0XvY",
+      "wrHolder": "RunnyMcGee",
+      "wrTime": 17235,
+      "wrDate": "2026-12-01T19:51:53+00:00",
+      "secondHolder": "Childish..",
+      "secondTime": 17862,
+      "error": null
+    },
+    {
+      "number": 266,
+      "name": "Jump#266",
+      "uid": "lwCxL3iim4VJtsgqFXSDxXsESL7",
+      "wrHolder": "daku..",
+      "wrTime": 14625,
+      "wrDate": "2026-12-01T19:30:16+00:00",
+      "secondHolder": "Feraligat_r",
+      "secondTime": 14704,
+      "error": null
+    },
+    {
+      "number": 267,
+      "name": "Jump#267",
+      "uid": "8SlXjVHBLwt2JfJE6gyVatS50le",
+      "wrHolder": "Getsu..",
+      "wrTime": 19968,
+      "wrDate": "2026-12-04T15:35:07+00:00",
+      "secondHolder": "KeboTM",
+      "secondTime": 20122,
+      "error": null
+    },
+    {
+      "number": 268,
+      "name": "Jump#268",
+      "uid": "RWxliGcHi62RYs_3z6HYyGrnBUk",
+      "wrHolder": "Getsu..",
+      "wrTime": 23231,
+      "wrDate": "2026-12-04T16:59:38+00:00",
+      "secondHolder": "ollo_25",
+      "secondTime": 23914,
+      "error": null
+    },
+    {
+      "number": 269,
+      "name": "Jump#269",
+      "uid": "u0ZVrJjPsUknE_2usm1woxGg6Ud",
+      "wrHolder": "SweatySando",
+      "wrTime": 18606,
+      "wrDate": "2026-12-05T22:06:25+00:00",
+      "secondHolder": "matusem",
+      "secondTime": 22038,
       "error": null
     }
   ]
