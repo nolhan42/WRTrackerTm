@@ -1,4 +1,8 @@
-const mapTableBody = document.getElementById("mapTableBody");
+const mapFolders = document.getElementById("mapFolders");
+
+// Number of maps in each "Jump Part" folder
+const MAPS_PER_FOLDER = 25;
+const openFolders = new Set(); // remembers what is open between reloads
 const top5TableBody = document.getElementById("top5TableBody");
 const lastWrTableBody = document.getElementById("lastWrTableBody");
 const statusText = document.getElementById("statusText");
@@ -15,7 +19,14 @@ const colors = [
   "#C0C0C0", // Silver
   "#CD7F32"  // Bronze
 ];
-const icons = ["👑", "🥈", "🥉", "🏅", " "];
+
+const icons = [
+  "Img/medalChampion.png",
+  "Img/medalAuthor.png",
+  "Img/medalGold.png",
+  "Img/medalSilver.png",
+  "Img/medalBronze.png"
+];
 
 function formatTime(ms) {
   if (typeof ms !== "number") return "-";
@@ -154,7 +165,7 @@ function renderTop5(maps) {
     playerRanks[player] = index;
 
     row.innerHTML = `
-      <td>${icons[index]} ${index + 1}</td>
+      <td><img class="medal" src="${icons[index]}" alt=""> ${index + 1}</td>
       <td>${player}</td>
       <td>${count}</td>
     `;
@@ -195,6 +206,7 @@ function renderLastWRTable(maps) {
     row.addEventListener("click", () => {
       const targetRow = document.getElementById(`map-${map.number}`);
       if (targetRow) {
+        targetRow.closest("details").open = true;
         targetRow.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     });
@@ -203,10 +215,71 @@ function renderLastWRTable(maps) {
   });
 }
 
+/*----------------------------------------MAP TABLE----------------------------------------*/
+function renderFolders(maps, playerRanks) {
+  const folders = new Map();
 
-function renderMapsTable(maps, playerRanks) {
-  mapTableBody.innerHTML = "";
+  for (const map of maps) {
+    const part = Math.ceil(map.number / MAPS_PER_FOLDER);
+    if (!folders.has(part)) folders.set(part, []);
+    folders.get(part).push(map);
+  }
 
+  mapFolders.innerHTML = "";
+
+  for (const [part, folderMaps] of [...folders].sort((a, b) => a[0] - b[0])) {
+    const folder = document.createElement("details");
+    folder.className = "folder";
+    folder.open = openFolders.has(part);
+
+    let info = `${folderMaps.length} maps`;
+    if (selectedPlayer) {
+      const found = folderMaps.filter(
+        map => map.wrHolder?.toLowerCase() === selectedPlayer.toLowerCase()
+      ).length;
+      info = `${found} WR${found === 1 ? "" : "s"} / ${info}`;
+    }
+
+    folder.innerHTML = `
+      <summary>
+        <span>Jump Part ${part}</span>
+        <span class="folder-info">${info}</span>
+      </summary>
+      <table>
+        <thead>
+          <tr><th>Map</th><th>WR Holder</th><th>WR Time</th><th>AT</th><th>Date / Status</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    `;
+
+    folder.querySelector("summary").style.backgroundImage = `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("Img/${part}.jpg")`;
+
+    folder.addEventListener("toggle", () => {
+      if (!folder.isConnected) return;
+      if (folder.open) openFolders.add(part);
+      else openFolders.delete(part);
+    });
+
+    renderMapRows(folder.querySelector("tbody"), folderMaps, playerRanks);
+    mapFolders.appendChild(folder);
+  }
+}
+
+/*-------------------------AuthorTime dif-------------------------*/
+function authorTimeDiff(wr, AT){
+  const loadedDif = AT - wr;
+
+  if (loadedDif <= 0){
+    return "(+" + formatTime(-loadedDif) + ")"
+  } else if (loadedDif > 0){
+    return "(-" + formatTime(loadedDif) + ")"
+  } else {
+    return null
+  }
+}
+
+function renderMapRows(tableBody, maps, playerRanks) {
   for (const map of maps) {
     const row = document.createElement("tr");
 
@@ -258,7 +331,8 @@ function renderMapsTable(maps, playerRanks) {
     row.innerHTML = `
       <td>${map.name ?? "-"}</td>
       <td>${map.wrHolder ?? "Not found"}</td>
-      <td>${map.wrTime != null ? formatTime(map.wrTime) : "-"}</td>
+      <td>${map.wrTime != null ? formatTime(map.wrTime) + " " + authorTimeDiff(map.wrTime, map.authorTime) : "-"}</td>
+      <td><img class="medal" src="Img/medalAuthor.png"> ${formatTime(map.authorTime)}</td>
       <td>${statusCellContent}</td>
     `;
 
@@ -270,8 +344,8 @@ function renderMapsTable(maps, playerRanks) {
       });
     }
 
-    mapTableBody.appendChild(row);
-    mapTableBody.appendChild(detailsRow);
+    tableBody.appendChild(row);
+    tableBody.appendChild(detailsRow);
   }
 }
 
@@ -297,13 +371,9 @@ async function loadMaps() {
     renderStatus(data.lastUpdate, data.isRefreshing, data.maps.length);
     renderTop5(data.maps);
     renderLastWRTable(data.maps);
-    renderMapsTable(data.maps, playerRanks);
+    renderFolders(data.maps, playerRanks);
   } catch (error) {
-    mapTableBody.innerHTML = `
-      <tr>
-        <td colspan="5">Failed to load data: ${error.message}</td>
-      </tr>
-    `;
+    mapFolders.textContent = `Failed to load data: ${error.message}`;
 
     top5TableBody.innerHTML = `
       <tr>

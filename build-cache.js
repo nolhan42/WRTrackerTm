@@ -76,6 +76,25 @@ async function fetchMapWR(map) {
   }
 }
 
+// The author time is on /api/map, not on the leaderboard. It's a plain number.
+async function fetchAuthorTime(uid) {
+  try {
+    await delay(DELAY_BETWEEN_REQUESTS_MS);
+    const response = await fetch(`https://trackmania.io/api/map/${uid}`, {
+      headers: {
+        Accept: "application/json",
+        "User-Agent": "wrtrackertm-cache-builder"
+      }
+    });
+    if (!response.ok) return null;
+    const data = await response.json();
+    return data?.authorScore ?? null;
+  } catch (error) {
+    console.error(`Failed to get author time for ${uid}:`, error.message);
+    return null;
+  }
+}
+
 async function main() {
   const maps = readJsonFile(MAPS_FILE, []);
   if (!Array.isArray(maps)) {
@@ -84,12 +103,18 @@ async function main() {
 
   const results = [];
 
+  // Author times already saved don't need to be asked for again
+  const oldMaps = readJsonFile(CACHE_FILE, {}).maps ?? [];
+  const savedAuthorTimes = new Map(oldMaps.map(m => [m.uid, m.authorTime]));
+
   for (let i = 0; i < maps.length; i += BATCH_SIZE) {
     const batch = maps.slice(i, i + BATCH_SIZE);
     console.log(`Refreshing batch ${i / BATCH_SIZE + 1}/${Math.ceil(maps.length / BATCH_SIZE)}`);
 
     for (const map of batch) {
       const result = await fetchMapWR(map);
+      result.authorTime =
+        savedAuthorTimes.get(map.uid) ?? await fetchAuthorTime(map.uid);
       results.push(result);
       await delay(DELAY_BETWEEN_REQUESTS_MS);
     }

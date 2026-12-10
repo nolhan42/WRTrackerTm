@@ -142,7 +142,6 @@ async function fetchMapWR(map) {
     const data = await response.json();
     const wr = data?.tops?.[0] ?? null;
     const second = data?.tops?.[1] ?? null;
-    const mapInfo = data?.map ?? null;
 
     return {
       ...map,
@@ -152,8 +151,6 @@ async function fetchMapWR(map) {
       secondTime: second?.time ?? null,   //second place, so technically old WR
       secondHolder: second?.player?.name ?? null,
 
-      authorTime: mapInfo?.authorScore?.time ?? null,
-      
       error: wr ? null : "No tops data"
     };
   } catch (error) {
@@ -167,6 +164,28 @@ async function fetchMapWR(map) {
       authorTime: null,
       error: error.message
     };
+  }
+}
+
+// The author time is on /api/map, not on the leaderboard. It's a plain number.
+async function fetchAuthorTime(uid) {
+  try {
+    await delay(DELAY_BETWEEN_REQUESTS_MS);
+    const response = await fetch(`https://trackmania.io/api/map/${uid}`, {
+      headers: {
+        Accept: "application/json",
+        "User-Agent": "trackmania-wr-tracker"
+      }
+    });
+    if (!response.ok) {
+      console.error(`Author time for ${uid}: HTTP ${response.status}`);
+      return null;
+    }
+    const data = await response.json();
+    return data?.authorScore ?? null;
+  } catch (error) {
+    console.error(`Failed to get author time for ${uid}:`, error.message);
+    return null;
   }
 }
 
@@ -202,6 +221,10 @@ async function refreshCache() {
             rateLimited: undefined
           });
         }
+
+        // Only asked once per map, then reused from the cache
+        results[results.length - 1].authorTime =
+          previous?.authorTime ?? await fetchAuthorTime(map.uid);
 
         await delay(DELAY_BETWEEN_REQUESTS_MS);
       }

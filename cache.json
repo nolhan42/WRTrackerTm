@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-08T14:01:19.012Z",
+  "lastUpdate": "2026-12-10T14:13:27.425Z",
   "maps": [
     {
       "number": 1,
@@ -8,9 +8,10 @@
       "wrHolder": "wolfjokertm",
       "wrTime": 5872,
       "wrDate": "2024-11-09T19:47:54+00:00",
-      "secondHolder": "whymypaypayhard",
       "secondTime": 5875,
-      "error": null
+      "secondHolder": "whymypaypayhard",
+      "error": null,
+      "authorTime": 5925
     },
     {
       "number": 2,
@@ -19,9 +20,10 @@
       "wrHolder": "Sh0yo34",
       "wrTime": 9228,
       "wrDate": "2024-06-24T05:07:18+00:00",
-      "secondHolder": "pippoilio",
       "secondTime": 9258,
-      "error": null
+      "secondHolder": "pippoilio",
+      "error": null,
+      "authorTime": 9364
     },
     {
       "number": 3,
@@ -30,9 +32,10 @@
       "wrHolder": "wolfjokertm",
       "wrTime": 7355,
       "wrDate": "2024-11-08T17:04:12+00:00",
-      "secondHolder": "Clemalb_",
       "secondTime": 7372,
-      "error": null
+      "secondHolder": "Clemalb_",
+      "error": null,
+      "authorTime": 7662
     },
     {
       "number": 4,
@@ -41,9 +44,10 @@
       "wrHolder": "M0USSi",
       "wrTime": 8892,
       "wrDate": "2025-04-13T21:15:12+00:00",
-      "secondHolder": "MgIns4nity77",
       "secondTime": 8938,
-      "error": null
+      "secondHolder": "MgIns4nity77",
+      "error": null,
+      "authorTime": 9945
     },
     {
       "number": 5,
@@ -52,9 +56,10 @@
       "wrHolder": "FoxFaceTM",
       "wrTime": 5019,
       "wrDate": "2024-02-25T17:38:34+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 5059,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 5529
     },
     {
       "number": 6,
@@ -63,9 +68,10 @@
       "wrHolder": "ELDI.",
       "wrTime": 9590,
       "wrDate": "2025-01-16T16:08:27+00:00",
-      "secondHolder": "iPriMe..",
       "secondTime": 9593,
-      "error": null
+      "secondHolder": "iPriMe..",
+      "error": null,
+      "authorTime": 9625
     },
     {
       "number": 7,
@@ -74,9 +80,10 @@
       "wrHolder": "BasicallyToast.",
       "wrTime": 12862,
       "wrDate": "2024-04-22T22:07:20+00:00",
-      "secondHolder": "julii36969",
       "secondTime": 12958,
-      "error": null
+      "secondHolder": "julii36969",
+      "error": null,
+      "authorTime": 13465
     },
     {
       "number": 8,
@@ -85,9 +92,10 @@
       "wrHolder": "MADFACEMANN",
       "wrTime": 4402,
       "wrDate": "2025-08-05T01:54:07+00:00",
-      "secondHolder": "BLNK_TM",
       "secondTime": 4404,
-      "error": null
+      "secondHolder": "BLNK_TM",
+      "error": null,
+      "authorTime": 4432
     },
     {
       "number": 9,
@@ -96,9 +104,10 @@
       "wrHolder": "sola14.",
       "wrTime": 6126,
       "wrDate": "2024-07-03T19:55:01+00:00",
-      "secondHolder": "GJJameson",
       "secondTime": 6129,
-      "error": null
+      "secondHolder": "GJJameson",
+      "error": null,
+      "authorTime": 6224
     },
     {
       "number": 10,
@@ -107,9 +116,10 @@
       "wrHolder": "DiscoBabs",
       "wrTime": 7221,
       "wrDate": "2023-04-19T04:49:20+00:00",
-      "secondHolder": "Qewnine",
       "secondTime": 7251,
-      "error": null
+      "secondHolder": "Qewnine",
+      "error": null,
+      "authorTime": 7506
     },
     {
       "number": 11,
@@ -118,9 +128,10 @@
       "wrHolder": "FoxLoner57",
       "wrTime": 9833,
       "wrDate": "2025-05-08T19:42:40+00:00",
-      "secondHolder": "Hemiphsphere",
       "secondTime": 9833,
-      "error": null
+      "secondHolder": "Hemiphsphere",
+      "error": null,
+      "authorTime": 9916
     },
     {
       "number": 12,
@@ -129,9 +140,10 @@
       "wrHolder": "GothMommyTM",
       "wrTime": 7923,
       "wrDate": "2023-11-16T22:59:51+00:00",
-      "secondHolder": "Alex__08__",
       "secondTime": 8060,
-      "error": null
+      "secondHolder": "Alex__08__",
+      "error": null,
+      "authorTime": 8650
     },
     {
       "number": 13,
@@ -140,9 +152,10 @@
       "wrHolder": "julii36969",
       "wrTime": 10470,
       "wrDate": "2025-04-28T13:49:56+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 10490,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 13184
     },
     {
       "number": 14,
@@ -151,9 +164,10 @@
       "wrHolder": "keby..",
       "wrTime": 11155,
       "wrDate": "2023-05-20T13:50:58+00:00",
-      "secondHolder": "Poepboer",
       "secondTime": 11158,
-      "error": null
+      "secondHolder": "Poepboer",
+      "error": null,
+      "authorTime": 11298
     },
     {
       "number": 15,
@@ -162,9 +176,10 @@
       "wrHolder": "Eggy-.-",
       "wrTime": 6443,
       "wrDate": "2023-08-16T03:53:28+00:00",
-      "secondHolder": "Denniss..",
       "secondTime": 6446,
-      "error": null
+      "secondHolder": "Denniss..",
+      "error": null,
+      "authorTime": 6498
     },
     {
       "number": 16,
@@ -173,9 +188,10 @@
       "wrHolder": "Spacing.",
       "wrTime": 9606,
       "wrDate": "2026-04-22T21:41:21+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 9618,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 9754
     },
     {
       "number": 17,
@@ -184,9 +200,10 @@
       "wrHolder": "Wiz5914",
       "wrTime": 13306,
       "wrDate": "2024-09-11T00:07:14+00:00",
-      "secondHolder": "julii36969",
       "secondTime": 13338,
-      "error": null
+      "secondHolder": "julii36969",
+      "error": null,
+      "authorTime": 13456
     },
     {
       "number": 18,
@@ -195,9 +212,10 @@
       "wrHolder": "altti-",
       "wrTime": 13506,
       "wrDate": "2026-03-13T15:35:11+00:00",
-      "secondHolder": "letterA",
       "secondTime": 13513,
-      "error": null
+      "secondHolder": "letterA",
+      "error": null,
+      "authorTime": 14243
     },
     {
       "number": 19,
@@ -206,9 +224,10 @@
       "wrHolder": "LucaSniperTrick",
       "wrTime": 7995,
       "wrDate": "2026-10-06T12:58:42+00:00",
-      "secondHolder": "FoxFaceTM",
       "secondTime": 8017,
-      "error": null
+      "secondHolder": "FoxFaceTM",
+      "error": null,
+      "authorTime": 8150
     },
     {
       "number": 20,
@@ -217,9 +236,10 @@
       "wrHolder": "Tram15.",
       "wrTime": 9816,
       "wrDate": "2026-04-25T20:46:15+00:00",
-      "secondHolder": "MgIns4nity77",
       "secondTime": 9886,
-      "error": null
+      "secondHolder": "MgIns4nity77",
+      "error": null,
+      "authorTime": 10000
     },
     {
       "number": 21,
@@ -228,9 +248,10 @@
       "wrHolder": "FlameCasterTM",
       "wrTime": 7768,
       "wrDate": "2026-05-07T20:49:13+00:00",
-      "secondHolder": "KetchupDisliker",
       "secondTime": 7774,
-      "error": null
+      "secondHolder": "KetchupDisliker",
+      "error": null,
+      "authorTime": 8000
     },
     {
       "number": 22,
@@ -239,9 +260,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 12025,
       "wrDate": "2024-07-01T15:49:31+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 12124,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 13000
     },
     {
       "number": 23,
@@ -250,9 +272,10 @@
       "wrHolder": "Limpan.",
       "wrTime": 8837,
       "wrDate": "2024-12-29T01:12:36+00:00",
-      "secondHolder": "SliceTM",
       "secondTime": 8848,
-      "error": null
+      "secondHolder": "SliceTM",
+      "error": null,
+      "authorTime": 8860
     },
     {
       "number": 24,
@@ -261,9 +284,10 @@
       "wrHolder": "Omme.tm",
       "wrTime": 7091,
       "wrDate": "2024-10-30T23:06:10+00:00",
-      "secondHolder": "julii36969",
       "secondTime": 7091,
-      "error": null
+      "secondHolder": "julii36969",
+      "error": null,
+      "authorTime": 7150
     },
     {
       "number": 25,
@@ -272,9 +296,10 @@
       "wrHolder": "MADFACEMANN",
       "wrTime": 3397,
       "wrDate": "2025-08-05T01:22:40+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 3398,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 3650
     },
     {
       "number": 26,
@@ -283,9 +308,10 @@
       "wrHolder": "tvmwfn",
       "wrTime": 3829,
       "wrDate": "2025-03-25T00:05:22+00:00",
-      "secondHolder": "VengefulClaw0",
       "secondTime": 4031,
-      "error": null
+      "secondHolder": "VengefulClaw0",
+      "error": null,
+      "authorTime": 8074
     },
     {
       "number": 27,
@@ -294,9 +320,10 @@
       "wrHolder": "KorkiiTM",
       "wrTime": 8968,
       "wrDate": "2026-05-24T23:40:01+00:00",
-      "secondHolder": "DxlqnTM",
       "secondTime": 8992,
-      "error": null
+      "secondHolder": "DxlqnTM",
+      "error": null,
+      "authorTime": 9205
     },
     {
       "number": 28,
@@ -305,9 +332,10 @@
       "wrHolder": "FoxFaceTM",
       "wrTime": 10345,
       "wrDate": "2024-04-01T14:09:27+00:00",
-      "secondHolder": "julii36969",
       "secondTime": 10352,
-      "error": null
+      "secondHolder": "julii36969",
+      "error": null,
+      "authorTime": 10410
     },
     {
       "number": 29,
@@ -316,9 +344,10 @@
       "wrHolder": "jujumasterr",
       "wrTime": 12264,
       "wrDate": "2025-09-17T13:55:28+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 12358,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 13650
     },
     {
       "number": 30,
@@ -327,9 +356,10 @@
       "wrHolder": "BasicallyToast.",
       "wrTime": 11173,
       "wrDate": "2024-11-11T11:37:18+00:00",
-      "secondHolder": "AgedFruit",
       "secondTime": 11184,
-      "error": null
+      "secondHolder": "AgedFruit",
+      "error": null,
+      "authorTime": 11224
     },
     {
       "number": 31,
@@ -338,9 +368,10 @@
       "wrHolder": "tommac1n0",
       "wrTime": 7873,
       "wrDate": "2026-07-31T18:38:55+00:00",
-      "secondHolder": "MrDumle",
       "secondTime": 7879,
-      "error": null
+      "secondHolder": "MrDumle",
+      "error": null,
+      "authorTime": 8200
     },
     {
       "number": 32,
@@ -349,9 +380,10 @@
       "wrHolder": "skrosps-_-",
       "wrTime": 17674,
       "wrDate": "2026-04-28T16:02:00+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 17692,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 18900
     },
     {
       "number": 33,
@@ -360,9 +392,10 @@
       "wrHolder": "furija78",
       "wrTime": 5652,
       "wrDate": "2025-02-22T16:08:08+00:00",
-      "secondHolder": "Zol_dsr",
       "secondTime": 5655,
-      "error": null
+      "secondHolder": "Zol_dsr",
+      "error": null,
+      "authorTime": 5678
     },
     {
       "number": 34,
@@ -371,9 +404,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 6358,
       "wrDate": "2024-05-11T14:42:31+00:00",
-      "secondHolder": "Scrapie98",
       "secondTime": 6358,
-      "error": null
+      "secondHolder": "Scrapie98",
+      "error": null,
+      "authorTime": 7475
     },
     {
       "number": 35,
@@ -382,9 +416,10 @@
       "wrHolder": "Wiz5914",
       "wrTime": 10205,
       "wrDate": "2024-07-30T01:51:35+00:00",
-      "secondHolder": "Franswazig",
       "secondTime": 10254,
-      "error": null
+      "secondHolder": "Franswazig",
+      "error": null,
+      "authorTime": 11000
     },
     {
       "number": 36,
@@ -393,9 +428,10 @@
       "wrHolder": "MADFACEMANN",
       "wrTime": 5525,
       "wrDate": "2025-08-07T18:03:47+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 5598,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 5735
     },
     {
       "number": 37,
@@ -404,9 +440,10 @@
       "wrHolder": "Nieqtv",
       "wrTime": 7278,
       "wrDate": "2025-05-17T12:00:11+00:00",
-      "secondHolder": "Tv_king",
       "secondTime": 7278,
-      "error": null
+      "secondHolder": "Tv_king",
+      "error": null,
+      "authorTime": 7332
     },
     {
       "number": 38,
@@ -415,9 +452,10 @@
       "wrHolder": "binsky.",
       "wrTime": 9356,
       "wrDate": "2026-10-12T04:52:13+00:00",
-      "secondHolder": "Fatelyed",
       "secondTime": 9454,
-      "error": null
+      "secondHolder": "Fatelyed",
+      "error": null,
+      "authorTime": 9875
     },
     {
       "number": 39,
@@ -426,9 +464,10 @@
       "wrHolder": "Zofaiiz",
       "wrTime": 7887,
       "wrDate": "2025-06-20T01:37:21+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 8301,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 9064
     },
     {
       "number": 40,
@@ -437,9 +476,10 @@
       "wrHolder": "BrenTM",
       "wrTime": 6937,
       "wrDate": "2024-12-27T20:07:19+00:00",
-      "secondHolder": "ComplexStatics_",
       "secondTime": 6938,
-      "error": null
+      "secondHolder": "ComplexStatics_",
+      "error": null,
+      "authorTime": 7052
     },
     {
       "number": 41,
@@ -448,9 +488,10 @@
       "wrHolder": "Nopix.",
       "wrTime": 9329,
       "wrDate": "2025-06-13T16:43:54+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 9529,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 11286
     },
     {
       "number": 42,
@@ -459,9 +500,10 @@
       "wrHolder": "TurtledTM",
       "wrTime": 8865,
       "wrDate": "2024-08-21T01:08:35+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 8968,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 9341
     },
     {
       "number": 43,
@@ -470,9 +512,10 @@
       "wrHolder": "DxlqnTM",
       "wrTime": 11385,
       "wrDate": "2026-02-07T17:53:05+00:00",
-      "secondHolder": "CR7MENTALITY.",
       "secondTime": 11388,
-      "error": null
+      "secondHolder": "CR7MENTALITY.",
+      "error": null,
+      "authorTime": 12680
     },
     {
       "number": 44,
@@ -481,9 +524,10 @@
       "wrHolder": "furija78",
       "wrTime": 7238,
       "wrDate": "2025-03-06T14:28:09+00:00",
-      "secondHolder": "PopClub5824",
       "secondTime": 7825,
-      "error": null
+      "secondHolder": "PopClub5824",
+      "error": null,
+      "authorTime": 8408
     },
     {
       "number": 45,
@@ -492,9 +536,10 @@
       "wrHolder": "SpongeBrain77",
       "wrTime": 8645,
       "wrDate": "2024-03-24T22:08:52+00:00",
-      "secondHolder": "Lola_Hot_Stream",
       "secondTime": 8645,
-      "error": null
+      "secondHolder": "Lola_Hot_Stream",
+      "error": null,
+      "authorTime": 8745
     },
     {
       "number": 46,
@@ -503,9 +548,10 @@
       "wrHolder": "Aluji.",
       "wrTime": 5953,
       "wrDate": "2024-07-29T03:17:30+00:00",
-      "secondHolder": "Mr_Mochipet",
       "secondTime": 6007,
-      "error": null
+      "secondHolder": "Mr_Mochipet",
+      "error": null,
+      "authorTime": 6171
     },
     {
       "number": 47,
@@ -514,9 +560,10 @@
       "wrHolder": "SneakyS14",
       "wrTime": 14048,
       "wrDate": "2026-07-17T22:15:55+00:00",
-      "secondHolder": "Penguin0Oo",
       "secondTime": 14070,
-      "error": null
+      "secondHolder": "Penguin0Oo",
+      "error": null,
+      "authorTime": 14417
     },
     {
       "number": 48,
@@ -525,9 +572,10 @@
       "wrHolder": "Robibouze",
       "wrTime": 16667,
       "wrDate": "2026-07-10T09:20:02+00:00",
-      "secondHolder": "Voqh",
       "secondTime": 16753,
-      "error": null
+      "secondHolder": "Voqh",
+      "error": null,
+      "authorTime": 17978
     },
     {
       "number": 49,
@@ -536,9 +584,10 @@
       "wrHolder": "rattarme23",
       "wrTime": 7054,
       "wrDate": "2026-08-10T23:54:09+00:00",
-      "secondHolder": "Franswazig",
       "secondTime": 7064,
-      "error": null
+      "secondHolder": "Franswazig",
+      "error": null,
+      "authorTime": 8684
     },
     {
       "number": 50,
@@ -547,9 +596,10 @@
       "wrHolder": "Speedfire141",
       "wrTime": 9648,
       "wrDate": "2023-12-10T13:58:24+00:00",
-      "secondHolder": "bigbenslayer",
       "secondTime": 9664,
-      "error": null
+      "secondHolder": "bigbenslayer",
+      "error": null,
+      "authorTime": 9929
     },
     {
       "number": 51,
@@ -558,9 +608,10 @@
       "wrHolder": "Bio_Arcane",
       "wrTime": 8462,
       "wrDate": "2024-09-03T06:51:45+00:00",
-      "secondHolder": "isutty5",
       "secondTime": 8628,
-      "error": null
+      "secondHolder": "isutty5",
+      "error": null,
+      "authorTime": 9005
     },
     {
       "number": 52,
@@ -569,9 +620,10 @@
       "wrHolder": "Papuul",
       "wrTime": 14914,
       "wrDate": "2025-06-07T20:22:31+00:00",
-      "secondHolder": "BavvFC",
       "secondTime": 14926,
-      "error": null
+      "secondHolder": "BavvFC",
+      "error": null,
+      "authorTime": 15125
     },
     {
       "number": 53,
@@ -580,9 +632,10 @@
       "wrHolder": "Blavok",
       "wrTime": 12080,
       "wrDate": "2026-01-31T00:05:26+00:00",
-      "secondHolder": "FoxFaceTM",
       "secondTime": 12085,
-      "error": null
+      "secondHolder": "FoxFaceTM",
+      "error": null,
+      "authorTime": 12113
     },
     {
       "number": 54,
@@ -591,9 +644,10 @@
       "wrHolder": "in-.-",
       "wrTime": 12879,
       "wrDate": "2024-11-04T01:15:16+00:00",
-      "secondHolder": "Dussll",
       "secondTime": 12922,
-      "error": null
+      "secondHolder": "Dussll",
+      "error": null,
+      "authorTime": 13648
     },
     {
       "number": 55,
@@ -602,9 +656,10 @@
       "wrHolder": "pb.y.d",
       "wrTime": 9281,
       "wrDate": "2025-12-21T07:53:07+00:00",
-      "secondHolder": "MgIns4nity77",
       "secondTime": 9286,
-      "error": null
+      "secondHolder": "MgIns4nity77",
+      "error": null,
+      "authorTime": 9538
     },
     {
       "number": 56,
@@ -613,9 +668,10 @@
       "wrHolder": "BasicallyToast.",
       "wrTime": 11880,
       "wrDate": "2026-01-06T16:57:34+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 11890,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 11905
     },
     {
       "number": 57,
@@ -624,9 +680,10 @@
       "wrHolder": "serpentm",
       "wrTime": 6147,
       "wrDate": "2024-01-12T20:41:48+00:00",
-      "secondHolder": "FRICKY-",
       "secondTime": 6147,
-      "error": null
+      "secondHolder": "FRICKY-",
+      "error": null,
+      "authorTime": 7844
     },
     {
       "number": 58,
@@ -635,9 +692,10 @@
       "wrHolder": "BUXKSK_",
       "wrTime": 13831,
       "wrDate": "2026-02-13T01:18:32+00:00",
-      "secondHolder": "Tram15.",
       "secondTime": 13843,
-      "error": null
+      "secondHolder": "Tram15.",
+      "error": null,
+      "authorTime": 14051
     },
     {
       "number": 59,
@@ -646,9 +704,10 @@
       "wrHolder": "KetchupDisliker",
       "wrTime": 7708,
       "wrDate": "2026-05-11T05:35:48+00:00",
-      "secondHolder": "pignterrxr",
       "secondTime": 7879,
-      "error": null
+      "secondHolder": "pignterrxr",
+      "error": null,
+      "authorTime": 13205
     },
     {
       "number": 60,
@@ -657,9 +716,10 @@
       "wrHolder": "NoT_Luckiii",
       "wrTime": 9770,
       "wrDate": "2024-06-20T16:37:12+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 9774,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 10198
     },
     {
       "number": 61,
@@ -668,9 +728,10 @@
       "wrHolder": "vORTEX7_",
       "wrTime": 8903,
       "wrDate": "2024-11-17T00:30:48+00:00",
-      "secondHolder": "FoxFaceTM",
       "secondTime": 8920,
-      "error": null
+      "secondHolder": "FoxFaceTM",
+      "error": null,
+      "authorTime": 9294
     },
     {
       "number": 62,
@@ -679,9 +740,10 @@
       "wrHolder": "skrosps-_-",
       "wrTime": 11514,
       "wrDate": "2026-05-07T16:39:24+00:00",
-      "secondHolder": "Wh1Te-AnGeL-31",
       "secondTime": 11540,
-      "error": null
+      "secondHolder": "Wh1Te-AnGeL-31",
+      "error": null,
+      "authorTime": 11685
     },
     {
       "number": 63,
@@ -690,9 +752,10 @@
       "wrHolder": "sixumbr3lla.tm",
       "wrTime": 11191,
       "wrDate": "2025-05-13T22:06:41+00:00",
-      "secondHolder": "DexteR.773",
       "secondTime": 11191,
-      "error": null
+      "secondHolder": "DexteR.773",
+      "error": null,
+      "authorTime": 11256
     },
     {
       "number": 64,
@@ -701,9 +764,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 6295,
       "wrDate": "2024-05-11T17:22:03+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 6311,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 6494
     },
     {
       "number": 65,
@@ -712,9 +776,10 @@
       "wrHolder": "PuWWa",
       "wrTime": 11368,
       "wrDate": "2026-05-10T18:58:58+00:00",
-      "secondHolder": "Potaa_",
       "secondTime": 11469,
-      "error": null
+      "secondHolder": "Potaa_",
+      "error": null,
+      "authorTime": 12178
     },
     {
       "number": 66,
@@ -723,9 +788,10 @@
       "wrHolder": "Pnisj",
       "wrTime": 10075,
       "wrDate": "2025-02-26T04:00:44+00:00",
-      "secondHolder": "DarrahTM",
       "secondTime": 10075,
-      "error": null
+      "secondHolder": "DarrahTM",
+      "error": null,
+      "authorTime": 10202
     },
     {
       "number": 67,
@@ -734,9 +800,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 9511,
       "wrDate": "2024-06-14T11:56:39+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 9517,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 11719
     },
     {
       "number": 68,
@@ -745,9 +812,10 @@
       "wrHolder": "Keeba.",
       "wrTime": 10869,
       "wrDate": "2025-04-01T11:24:22+00:00",
-      "secondHolder": "BUXKSK_",
       "secondTime": 10922,
-      "error": null
+      "secondHolder": "BUXKSK_",
+      "error": null,
+      "authorTime": 11102
     },
     {
       "number": 69,
@@ -756,9 +824,10 @@
       "wrHolder": "IceTea_TM",
       "wrTime": 11603,
       "wrDate": "2025-06-10T10:32:28+00:00",
-      "secondHolder": "MgIns4nity77",
       "secondTime": 11634,
-      "error": null
+      "secondHolder": "MgIns4nity77",
+      "error": null,
+      "authorTime": 11748
     },
     {
       "number": 70,
@@ -767,9 +836,10 @@
       "wrHolder": "Thrillict",
       "wrTime": 11956,
       "wrDate": "2024-05-06T02:00:10+00:00",
-      "secondHolder": "skrosps-_-",
       "secondTime": 11971,
-      "error": null
+      "secondHolder": "skrosps-_-",
+      "error": null,
+      "authorTime": 12105
     },
     {
       "number": 71,
@@ -778,9 +848,10 @@
       "wrHolder": "olydl.",
       "wrTime": 11727,
       "wrDate": "2026-08-03T07:56:40+00:00",
-      "secondHolder": "BlueJinx",
       "secondTime": 11818,
-      "error": null
+      "secondHolder": "BlueJinx",
+      "error": null,
+      "authorTime": 12461
     },
     {
       "number": 72,
@@ -789,9 +860,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 10050,
       "wrDate": "2024-06-19T20:47:08+00:00",
-      "secondHolder": "Esti.Tabarnak",
       "secondTime": 10098,
-      "error": null
+      "secondHolder": "Esti.Tabarnak",
+      "error": null,
+      "authorTime": 11197
     },
     {
       "number": 73,
@@ -800,9 +872,10 @@
       "wrHolder": "NayzTM",
       "wrTime": 11504,
       "wrDate": "2024-08-18T16:30:43+00:00",
-      "secondHolder": "Razz3r_25",
       "secondTime": 11603,
-      "error": null
+      "secondHolder": "Razz3r_25",
+      "error": null,
+      "authorTime": 12922
     },
     {
       "number": 74,
@@ -811,9 +884,10 @@
       "wrHolder": "Itz.Iced",
       "wrTime": 15665,
       "wrDate": "2025-07-24T14:06:46+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 15668,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 15826
     },
     {
       "number": 75,
@@ -822,9 +896,10 @@
       "wrHolder": "yasfirework",
       "wrTime": 12808,
       "wrDate": "2025-05-16T01:57:19+00:00",
-      "secondHolder": "an.iq.too.low",
       "secondTime": 12813,
-      "error": null
+      "secondHolder": "an.iq.too.low",
+      "error": null,
+      "authorTime": 12831
     },
     {
       "number": 76,
@@ -833,9 +908,10 @@
       "wrHolder": "thgiN_",
       "wrTime": 12788,
       "wrDate": "2026-02-08T09:25:56+00:00",
-      "secondHolder": "Tram15.",
       "secondTime": 12858,
-      "error": null
+      "secondHolder": "Tram15.",
+      "error": null,
+      "authorTime": 13084
     },
     {
       "number": 77,
@@ -844,9 +920,10 @@
       "wrHolder": "Tram15.",
       "wrTime": 11823,
       "wrDate": "2025-06-20T13:48:04+00:00",
-      "secondHolder": "TheOrion_73",
       "secondTime": 11838,
-      "error": null
+      "secondHolder": "TheOrion_73",
+      "error": null,
+      "authorTime": 12084
     },
     {
       "number": 78,
@@ -855,9 +932,10 @@
       "wrHolder": "InfernoxSRT",
       "wrTime": 13497,
       "wrDate": "2024-06-17T09:21:24+00:00",
-      "secondHolder": "Mathyper59",
       "secondTime": 13573,
-      "error": null
+      "secondHolder": "Mathyper59",
+      "error": null,
+      "authorTime": 13633
     },
     {
       "number": 79,
@@ -866,9 +944,10 @@
       "wrHolder": "Sauergurke_",
       "wrTime": 13662,
       "wrDate": "2025-06-21T21:54:17+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 13733,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 13970
     },
     {
       "number": 80,
@@ -877,9 +956,10 @@
       "wrHolder": "skrosps-_-",
       "wrTime": 11637,
       "wrDate": "2026-05-03T09:45:11+00:00",
-      "secondHolder": "BlueJinx",
       "secondTime": 11680,
-      "error": null
+      "secondHolder": "BlueJinx",
+      "error": null,
+      "authorTime": 11828
     },
     {
       "number": 81,
@@ -888,9 +968,10 @@
       "wrHolder": "skrosps-_-",
       "wrTime": 8345,
       "wrDate": "2026-05-03T09:32:00+00:00",
-      "secondHolder": "oblivion.TM",
       "secondTime": 8366,
-      "error": null
+      "secondHolder": "oblivion.TM",
+      "error": null,
+      "authorTime": 8506
     },
     {
       "number": 82,
@@ -899,9 +980,10 @@
       "wrHolder": "Spacing.",
       "wrTime": 11776,
       "wrDate": "2026-01-22T18:42:18+00:00",
-      "secondHolder": "ROtrex..",
       "secondTime": 11814,
-      "error": null
+      "secondHolder": "ROtrex..",
+      "error": null,
+      "authorTime": 11921
     },
     {
       "number": 83,
@@ -910,9 +992,10 @@
       "wrHolder": "CptSalmon",
       "wrTime": 11088,
       "wrDate": "2025-07-29T16:03:17+00:00",
-      "secondHolder": "ElRouspetto2",
       "secondTime": 11123,
-      "error": null
+      "secondHolder": "ElRouspetto2",
+      "error": null,
+      "authorTime": 11425
     },
     {
       "number": 84,
@@ -921,9 +1004,10 @@
       "wrHolder": "Serphal",
       "wrTime": 9942,
       "wrDate": "2026-04-30T04:30:20+00:00",
-      "secondHolder": "sweetjazz.",
       "secondTime": 9992,
-      "error": null
+      "secondHolder": "sweetjazz.",
+      "error": null,
+      "authorTime": 10114
     },
     {
       "number": 85,
@@ -932,9 +1016,10 @@
       "wrHolder": "Tmartin-cool",
       "wrTime": 11922,
       "wrDate": "2025-05-17T20:30:41+00:00",
-      "secondHolder": "twin.tat",
       "secondTime": 11968,
-      "error": null
+      "secondHolder": "twin.tat",
+      "error": null,
+      "authorTime": 12068
     },
     {
       "number": 86,
@@ -943,9 +1028,10 @@
       "wrHolder": "MILMY",
       "wrTime": 10059,
       "wrDate": "2025-02-15T23:25:58+00:00",
-      "secondHolder": "FrenchWasHere.",
       "secondTime": 10069,
-      "error": null
+      "secondHolder": "FrenchWasHere.",
+      "error": null,
+      "authorTime": 10129
     },
     {
       "number": 87,
@@ -954,9 +1040,10 @@
       "wrHolder": "G420R",
       "wrTime": 10091,
       "wrDate": "2024-12-24T04:36:47+00:00",
-      "secondHolder": "djabski",
       "secondTime": 10096,
-      "error": null
+      "secondHolder": "djabski",
+      "error": null,
+      "authorTime": 10282
     },
     {
       "number": 88,
@@ -965,9 +1052,10 @@
       "wrHolder": "BasicallyToast.",
       "wrTime": 8503,
       "wrDate": "2026-04-10T16:17:42+00:00",
-      "secondHolder": "Vahur",
       "secondTime": 8506,
-      "error": null
+      "secondHolder": "Vahur",
+      "error": null,
+      "authorTime": 8568
     },
     {
       "number": 89,
@@ -976,9 +1064,10 @@
       "wrHolder": "Nowawawawawawa",
       "wrTime": 9824,
       "wrDate": "2026-08-02T10:04:06+00:00",
-      "secondHolder": "nicigoogle",
       "secondTime": 9837,
-      "error": null
+      "secondHolder": "nicigoogle",
+      "error": null,
+      "authorTime": 9980
     },
     {
       "number": 90,
@@ -987,9 +1076,10 @@
       "wrHolder": "BasicallyToast.",
       "wrTime": 8475,
       "wrDate": "2026-04-10T16:32:11+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 8485,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 8925
     },
     {
       "number": 91,
@@ -998,9 +1088,10 @@
       "wrHolder": "fallerguy",
       "wrTime": 9154,
       "wrDate": "2024-11-18T13:18:18+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 9199,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 9325
     },
     {
       "number": 92,
@@ -1009,9 +1100,10 @@
       "wrHolder": "Kunz..",
       "wrTime": 12107,
       "wrDate": "2025-07-26T22:58:27+00:00",
-      "secondHolder": "Aquariummm",
       "secondTime": 12154,
-      "error": null
+      "secondHolder": "Aquariummm",
+      "error": null,
+      "authorTime": 12388
     },
     {
       "number": 93,
@@ -1020,9 +1112,10 @@
       "wrHolder": "Anige",
       "wrTime": 16191,
       "wrDate": "2025-08-14T11:23:17+00:00",
-      "secondHolder": "Wiz5914",
       "secondTime": 16197,
-      "error": null
+      "secondHolder": "Wiz5914",
+      "error": null,
+      "authorTime": 16478
     },
     {
       "number": 94,
@@ -1031,9 +1124,10 @@
       "wrHolder": "Patale_",
       "wrTime": 10598,
       "wrDate": "2026-07-23T15:29:41+00:00",
-      "secondHolder": "JULSEMANN",
       "secondTime": 10605,
-      "error": null
+      "secondHolder": "JULSEMANN",
+      "error": null,
+      "authorTime": 10801
     },
     {
       "number": 95,
@@ -1042,9 +1136,10 @@
       "wrHolder": "Never.95",
       "wrTime": 10050,
       "wrDate": "2026-08-18T21:37:28+00:00",
-      "secondHolder": "Vray_Z",
       "secondTime": 10125,
-      "error": null
+      "secondHolder": "Vray_Z",
+      "error": null,
+      "authorTime": 10745
     },
     {
       "number": 96,
@@ -1053,9 +1148,10 @@
       "wrHolder": "MeTypsy",
       "wrTime": 11565,
       "wrDate": "2025-03-27T21:14:32+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 11574,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 11606
     },
     {
       "number": 97,
@@ -1064,9 +1160,10 @@
       "wrHolder": "Nick_PP.Milk",
       "wrTime": 8415,
       "wrDate": "2026-06-04T01:04:01+00:00",
-      "secondHolder": "Keeba.",
       "secondTime": 8421,
-      "error": null
+      "secondHolder": "Keeba.",
+      "error": null,
+      "authorTime": 8503
     },
     {
       "number": 98,
@@ -1075,9 +1172,10 @@
       "wrHolder": "Gallar_TM",
       "wrTime": 10782,
       "wrDate": "2024-07-05T01:47:58+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 10808,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 10873
     },
     {
       "number": 99,
@@ -1086,9 +1184,10 @@
       "wrHolder": "Blev..",
       "wrTime": 11878,
       "wrDate": "2025-04-12T17:21:04+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 11895,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 11935
     },
     {
       "number": 100,
@@ -1097,9 +1196,10 @@
       "wrHolder": "skyratchett",
       "wrTime": 10696,
       "wrDate": "2025-05-02T00:55:26+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 10732,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 10780
     },
     {
       "number": 101,
@@ -1108,9 +1208,10 @@
       "wrHolder": "TAS...",
       "wrTime": 9834,
       "wrDate": "2026-07-14T18:33:23+00:00",
-      "secondHolder": "Plombz",
       "secondTime": 9840,
-      "error": null
+      "secondHolder": "Plombz",
+      "error": null,
+      "authorTime": 9848
     },
     {
       "number": 102,
@@ -1119,9 +1220,10 @@
       "wrHolder": "Limelight-TM",
       "wrTime": 8980,
       "wrDate": "2026-04-26T00:08:46+00:00",
-      "secondHolder": "aethski",
       "secondTime": 8986,
-      "error": null
+      "secondHolder": "aethski",
+      "error": null,
+      "authorTime": 9014
     },
     {
       "number": 103,
@@ -1130,9 +1232,10 @@
       "wrHolder": "thebillysilly",
       "wrTime": 33213,
       "wrDate": "2025-12-26T04:00:09+00:00",
-      "secondHolder": "MustardF1",
       "secondTime": 33331,
-      "error": null
+      "secondHolder": "MustardF1",
+      "error": null,
+      "authorTime": 33695
     },
     {
       "number": 104,
@@ -1141,9 +1244,10 @@
       "wrHolder": "FlameCasterTM",
       "wrTime": 17064,
       "wrDate": "2024-10-30T20:41:16+00:00",
-      "secondHolder": "Patale_",
       "secondTime": 17133,
-      "error": null
+      "secondHolder": "Patale_",
+      "error": null,
+      "authorTime": 17465
     },
     {
       "number": 105,
@@ -1152,9 +1256,10 @@
       "wrHolder": "cutecore.",
       "wrTime": 14704,
       "wrDate": "2025-04-28T19:57:21+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 14713,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 14769
     },
     {
       "number": 106,
@@ -1163,9 +1268,10 @@
       "wrHolder": "Luukasa123",
       "wrTime": 9861,
       "wrDate": "2025-01-13T13:16:38+00:00",
-      "secondHolder": "TarporTM",
       "secondTime": 9870,
-      "error": null
+      "secondHolder": "TarporTM",
+      "error": null,
+      "authorTime": 9908
     },
     {
       "number": 107,
@@ -1174,9 +1280,10 @@
       "wrHolder": "Gooshy",
       "wrTime": 13776,
       "wrDate": "2025-05-09T11:53:03+00:00",
-      "secondHolder": "puchmu",
       "secondTime": 13786,
-      "error": null
+      "secondHolder": "puchmu",
+      "error": null,
+      "authorTime": 13817
     },
     {
       "number": 108,
@@ -1185,9 +1292,10 @@
       "wrHolder": "in-.-",
       "wrTime": 9291,
       "wrDate": "2025-04-19T22:07:11+00:00",
-      "secondHolder": "Kallaxtrom",
       "secondTime": 9315,
-      "error": null
+      "secondHolder": "Kallaxtrom",
+      "error": null,
+      "authorTime": 9411
     },
     {
       "number": 109,
@@ -1196,9 +1304,10 @@
       "wrHolder": "Avianna_Agile",
       "wrTime": 15418,
       "wrDate": "2026-06-16T19:41:00+00:00",
-      "secondHolder": "RedHeadedHawk",
       "secondTime": 15435,
-      "error": null
+      "secondHolder": "RedHeadedHawk",
+      "error": null,
+      "authorTime": 15501
     },
     {
       "number": 110,
@@ -1207,9 +1316,10 @@
       "wrHolder": "Sir_Lysergium",
       "wrTime": 14345,
       "wrDate": "2026-07-07T13:27:41+00:00",
-      "secondHolder": "UnprovenRuben",
       "secondTime": 14428,
-      "error": null
+      "secondHolder": "UnprovenRuben",
+      "error": null,
+      "authorTime": 14672
     },
     {
       "number": 111,
@@ -1218,9 +1328,10 @@
       "wrHolder": "BlueJinx",
       "wrTime": 20530,
       "wrDate": "2024-06-13T19:36:55+00:00",
-      "secondHolder": "Jxliano",
       "secondTime": 20576,
-      "error": null
+      "secondHolder": "Jxliano",
+      "error": null,
+      "authorTime": 21037
     },
     {
       "number": 112,
@@ -1229,9 +1340,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 8600,
       "wrDate": "2024-06-17T17:30:08+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 8602,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 8677
     },
     {
       "number": 113,
@@ -1240,9 +1352,10 @@
       "wrHolder": "mark52tm",
       "wrTime": 10835,
       "wrDate": "2026-09-08T18:47:31+00:00",
-      "secondHolder": "GamingGamest",
       "secondTime": 10872,
-      "error": null
+      "secondHolder": "GamingGamest",
+      "error": null,
+      "authorTime": 11382
     },
     {
       "number": 114,
@@ -1251,9 +1364,10 @@
       "wrHolder": "horjox",
       "wrTime": 14393,
       "wrDate": "2024-06-14T22:37:34+00:00",
-      "secondHolder": "Lefouore",
       "secondTime": 14398,
-      "error": null
+      "secondHolder": "Lefouore",
+      "error": null,
+      "authorTime": 14473
     },
     {
       "number": 115,
@@ -1262,9 +1376,10 @@
       "wrHolder": "Crazyioan1985",
       "wrTime": 9672,
       "wrDate": "2026-06-18T16:59:55+00:00",
-      "secondHolder": "CantEvenAim",
       "secondTime": 9690,
-      "error": null
+      "secondHolder": "CantEvenAim",
+      "error": null,
+      "authorTime": 9853
     },
     {
       "number": 116,
@@ -1273,9 +1388,10 @@
       "wrHolder": "NoodleWave",
       "wrTime": 14062,
       "wrDate": "2026-07-28T18:38:54+00:00",
-      "secondHolder": "twin.tat",
       "secondTime": 14104,
-      "error": null
+      "secondHolder": "twin.tat",
+      "error": null,
+      "authorTime": 14437
     },
     {
       "number": 117,
@@ -1284,9 +1400,10 @@
       "wrHolder": "Luukasa123",
       "wrTime": 7570,
       "wrDate": "2025-04-01T12:26:32+00:00",
-      "secondHolder": "Eddie__.",
       "secondTime": 7573,
-      "error": null
+      "secondHolder": "Eddie__.",
+      "error": null,
+      "authorTime": 7616
     },
     {
       "number": 118,
@@ -1295,9 +1412,10 @@
       "wrHolder": "zulesTM",
       "wrTime": 13108,
       "wrDate": "2025-06-15T15:23:51+00:00",
-      "secondHolder": "tintin-81",
       "secondTime": 13134,
-      "error": null
+      "secondHolder": "tintin81.",
+      "error": null,
+      "authorTime": 13335
     },
     {
       "number": 119,
@@ -1306,9 +1424,10 @@
       "wrHolder": "kesoo.",
       "wrTime": 11626,
       "wrDate": "2026-10-11T09:24:51+00:00",
-      "secondHolder": "MC_Hausmeister",
       "secondTime": 11638,
-      "error": null
+      "secondHolder": "MC_Hausmeister",
+      "error": null,
+      "authorTime": 11750
     },
     {
       "number": 120,
@@ -1317,9 +1436,10 @@
       "wrHolder": "Jxliano",
       "wrTime": 9876,
       "wrDate": "2025-05-10T15:51:37+00:00",
-      "secondHolder": "Windho",
       "secondTime": 9883,
-      "error": null
+      "secondHolder": "Windho",
+      "error": null,
+      "authorTime": 10373
     },
     {
       "number": 121,
@@ -1328,9 +1448,10 @@
       "wrHolder": "Crazyioan1985",
       "wrTime": 15498,
       "wrDate": "2026-08-28T17:20:28+00:00",
-      "secondHolder": "vigTM",
       "secondTime": 15518,
-      "error": null
+      "secondHolder": "vigTM",
+      "error": null,
+      "authorTime": 15678
     },
     {
       "number": 122,
@@ -1339,9 +1460,10 @@
       "wrHolder": "Kivii12",
       "wrTime": 12640,
       "wrDate": "2024-08-14T21:11:36+00:00",
-      "secondHolder": "AzeN__",
       "secondTime": 13520,
-      "error": null
+      "secondHolder": "AzeN__",
+      "error": null,
+      "authorTime": 14057
     },
     {
       "number": 123,
@@ -1350,9 +1472,10 @@
       "wrHolder": "vaysee",
       "wrTime": 16481,
       "wrDate": "2024-06-22T03:53:16+00:00",
-      "secondHolder": "dirtlover0273",
       "secondTime": 16533,
-      "error": null
+      "secondHolder": "dirtlover0273",
+      "error": null,
+      "authorTime": 16916
     },
     {
       "number": 124,
@@ -1361,9 +1484,10 @@
       "wrHolder": "NoT_Luckiii",
       "wrTime": 12666,
       "wrDate": "2026-03-19T18:03:41+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 12674,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 13313
     },
     {
       "number": 125,
@@ -1372,9 +1496,10 @@
       "wrHolder": "STEEBLY",
       "wrTime": 16126,
       "wrDate": "2024-10-16T03:14:24+00:00",
-      "secondHolder": "OreoDoodle",
       "secondTime": 16211,
-      "error": null
+      "secondHolder": "OreoDoodle",
+      "error": null,
+      "authorTime": 16303
     },
     {
       "number": 126,
@@ -1383,9 +1508,10 @@
       "wrHolder": "ELDI.",
       "wrTime": 16256,
       "wrDate": "2024-09-16T06:07:08+00:00",
-      "secondHolder": "SliceTM",
       "secondTime": 16265,
-      "error": null
+      "secondHolder": "SliceTM",
+      "error": null,
+      "authorTime": 16773
     },
     {
       "number": 127,
@@ -1394,9 +1520,10 @@
       "wrHolder": "RevertTM.",
       "wrTime": 13268,
       "wrDate": "2025-12-21T00:59:25+00:00",
-      "secondHolder": "emusic38",
       "secondTime": 13304,
-      "error": null
+      "secondHolder": "emusic38",
+      "error": null,
+      "authorTime": 13548
     },
     {
       "number": 128,
@@ -1405,9 +1532,10 @@
       "wrHolder": "ItsNuggett",
       "wrTime": 12928,
       "wrDate": "2025-08-17T15:47:10+00:00",
-      "secondHolder": "vaysee",
       "secondTime": 12978,
-      "error": null
+      "secondHolder": "vaysee",
+      "error": null,
+      "authorTime": 13205
     },
     {
       "number": 129,
@@ -1416,9 +1544,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 14922,
       "wrDate": "2024-07-18T15:12:04+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 15126,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 15303
     },
     {
       "number": 130,
@@ -1427,9 +1556,10 @@
       "wrHolder": "RedHeadedHawk",
       "wrTime": 15454,
       "wrDate": "2025-06-11T01:19:20+00:00",
-      "secondHolder": "Bedeux_TM",
       "secondTime": 15611,
-      "error": null
+      "secondHolder": "Bedeux_TM",
+      "error": null,
+      "authorTime": 16742
     },
     {
       "number": 131,
@@ -1438,9 +1568,10 @@
       "wrHolder": "Wiz5914",
       "wrTime": 12191,
       "wrDate": "2024-09-19T18:58:30+00:00",
-      "secondHolder": "Mustufa_Baig_",
       "secondTime": 12200,
-      "error": null
+      "secondHolder": "Mustufa_Baig_",
+      "error": null,
+      "authorTime": 12365
     },
     {
       "number": 132,
@@ -1449,9 +1580,10 @@
       "wrHolder": "varosifiJu",
       "wrTime": 14626,
       "wrDate": "2026-05-23T22:27:17+00:00",
-      "secondHolder": "Barbaroule",
       "secondTime": 14628,
-      "error": null
+      "secondHolder": "Barbaroule",
+      "error": null,
+      "authorTime": 14995
     },
     {
       "number": 133,
@@ -1460,9 +1592,10 @@
       "wrHolder": "ThePop.",
       "wrTime": 12762,
       "wrDate": "2025-03-18T17:30:05+00:00",
-      "secondHolder": "orkla_",
       "secondTime": 12789,
-      "error": null
+      "secondHolder": "orkla_",
+      "error": null,
+      "authorTime": 12913
     },
     {
       "number": 134,
@@ -1471,9 +1604,10 @@
       "wrHolder": "eLconn21",
       "wrTime": 10344,
       "wrDate": "2025-02-04T17:34:26+00:00",
-      "secondHolder": "Nowawawawawawa",
       "secondTime": 10394,
-      "error": null
+      "secondHolder": "Nowawawawawawa",
+      "error": null,
+      "authorTime": 10629
     },
     {
       "number": 135,
@@ -1482,9 +1616,10 @@
       "wrHolder": "xXpeenlordXx",
       "wrTime": 14706,
       "wrDate": "2026-11-19T22:09:25+00:00",
-      "secondHolder": "GeraldDuke",
       "secondTime": 14946,
-      "error": null
+      "secondHolder": "GeraldDuke",
+      "error": null,
+      "authorTime": 15038
     },
     {
       "number": 136,
@@ -1493,9 +1628,10 @@
       "wrHolder": "Fegir",
       "wrTime": 18884,
       "wrDate": "2025-04-28T13:46:18+00:00",
-      "secondHolder": "Larstm",
       "secondTime": 18935,
-      "error": null
+      "secondHolder": "Larstm",
+      "error": null,
+      "authorTime": 19154
     },
     {
       "number": 137,
@@ -1504,9 +1640,10 @@
       "wrHolder": "alxis7116",
       "wrTime": 18343,
       "wrDate": "2024-07-14T19:10:58+00:00",
-      "secondHolder": "noiszia",
       "secondTime": 18348,
-      "error": null
+      "secondHolder": "noiszia",
+      "error": null,
+      "authorTime": 18643
     },
     {
       "number": 138,
@@ -1515,9 +1652,10 @@
       "wrHolder": "BRand0M_TM",
       "wrTime": 18238,
       "wrDate": "2025-07-27T10:29:43+00:00",
-      "secondHolder": "ELDI.",
       "secondTime": 18248,
-      "error": null
+      "secondHolder": "ELDI.",
+      "error": null,
+      "authorTime": 18610
     },
     {
       "number": 139,
@@ -1526,9 +1664,10 @@
       "wrHolder": "ThePop.",
       "wrTime": 12974,
       "wrDate": "2025-04-16T19:54:56+00:00",
-      "secondHolder": "ZorglubTM",
       "secondTime": 13132,
-      "error": null
+      "secondHolder": "ZorglubTM",
+      "error": null,
+      "authorTime": 13473
     },
     {
       "number": 140,
@@ -1537,9 +1676,10 @@
       "wrHolder": "Nightroast",
       "wrTime": 18332,
       "wrDate": "2025-05-11T00:01:11+00:00",
-      "secondHolder": "No1ShadowFan.",
       "secondTime": 18338,
-      "error": null
+      "secondHolder": "No1ShadowFan.",
+      "error": null,
+      "authorTime": 18471
     },
     {
       "number": 141,
@@ -1548,9 +1688,10 @@
       "wrHolder": "Robibouze",
       "wrTime": 26488,
       "wrDate": "2026-01-15T13:23:34+00:00",
-      "secondHolder": "NoT_Luckiii",
       "secondTime": 26615,
-      "error": null
+      "secondHolder": "NoT_Luckiii",
+      "error": null,
+      "authorTime": 27122
     },
     {
       "number": 142,
@@ -1559,9 +1700,10 @@
       "wrHolder": "ELDI.",
       "wrTime": 13495,
       "wrDate": "2025-01-02T17:09:13+00:00",
-      "secondHolder": "TriliSk_",
       "secondTime": 13514,
-      "error": null
+      "secondHolder": "TriliSk_",
+      "error": null,
+      "authorTime": 13755
     },
     {
       "number": 143,
@@ -1570,9 +1712,10 @@
       "wrHolder": "jjbros822",
       "wrTime": 12826,
       "wrDate": "2024-07-14T16:27:44+00:00",
-      "secondHolder": "Cykelhjul",
       "secondTime": 12961,
-      "error": null
+      "secondHolder": "Cykelhjul",
+      "error": null,
+      "authorTime": 13373
     },
     {
       "number": 144,
@@ -1581,9 +1724,10 @@
       "wrHolder": "DexteR.771",
       "wrTime": 15764,
       "wrDate": "2025-05-30T11:12:01+00:00",
-      "secondHolder": "bendzso19",
       "secondTime": 16540,
-      "error": null
+      "secondHolder": "bendzso19",
+      "error": null,
+      "authorTime": 17008
     },
     {
       "number": 145,
@@ -1592,9 +1736,10 @@
       "wrHolder": "Wiz5914",
       "wrTime": 19133,
       "wrDate": "2024-09-19T19:39:22+00:00",
-      "secondHolder": "sjafo",
       "secondTime": 19370,
-      "error": null
+      "secondHolder": "sjafo",
+      "error": null,
+      "authorTime": 19852
     },
     {
       "number": 146,
@@ -1603,9 +1748,10 @@
       "wrHolder": "marhal7",
       "wrTime": 18142,
       "wrDate": "2024-07-17T16:08:59+00:00",
-      "secondHolder": "UnprovenRuben",
       "secondTime": 18183,
-      "error": null
+      "secondHolder": "UnprovenRuben",
+      "error": null,
+      "authorTime": 18678
     },
     {
       "number": 147,
@@ -1614,9 +1760,10 @@
       "wrHolder": "callmejoeri",
       "wrTime": 22512,
       "wrDate": "2026-05-15T18:44:22+00:00",
-      "secondHolder": "Angex_RJ",
       "secondTime": 22548,
-      "error": null
+      "secondHolder": "Angex_RJ",
+      "error": null,
+      "authorTime": 23052
     },
     {
       "number": 148,
@@ -1625,9 +1772,10 @@
       "wrHolder": "Cfil777",
       "wrTime": 19698,
       "wrDate": "2026-04-26T21:34:37+00:00",
-      "secondHolder": "alxis7116",
       "secondTime": 19786,
-      "error": null
+      "secondHolder": "alxis7116",
+      "error": null,
+      "authorTime": 19978
     },
     {
       "number": 149,
@@ -1636,9 +1784,10 @@
       "wrHolder": "Odgor.",
       "wrTime": 16092,
       "wrDate": "2026-06-18T19:47:15+00:00",
-      "secondHolder": "zen_753",
       "secondTime": 16108,
-      "error": null
+      "secondHolder": "zen_753",
+      "error": null,
+      "authorTime": 16508
     },
     {
       "number": 150,
@@ -1647,9 +1796,10 @@
       "wrHolder": "Scrapie98",
       "wrTime": 12013,
       "wrDate": "2025-11-18T17:05:40+00:00",
-      "secondHolder": "Nieqtv",
       "secondTime": 12016,
-      "error": null
+      "secondHolder": "Nieqtv",
+      "error": null,
+      "authorTime": 12370
     },
     {
       "number": 151,
@@ -1658,9 +1808,10 @@
       "wrHolder": "Analog-.-",
       "wrTime": 11508,
       "wrDate": "2026-03-30T22:16:05+00:00",
-      "secondHolder": "Vatsug44",
       "secondTime": 11535,
-      "error": null
+      "secondHolder": "Vatsug44",
+      "error": null,
+      "authorTime": 12331
     },
     {
       "number": 152,
@@ -1669,9 +1820,10 @@
       "wrHolder": "Jortim",
       "wrTime": 14398,
       "wrDate": "2025-05-24T20:51:22+00:00",
-      "secondHolder": "Mulga..",
       "secondTime": 14563,
-      "error": null
+      "secondHolder": "Mulga..",
+      "error": null,
+      "authorTime": 14732
     },
     {
       "number": 153,
@@ -1680,9 +1832,10 @@
       "wrHolder": "TimeBreaker1",
       "wrTime": 17239,
       "wrDate": "2026-05-22T11:39:02+00:00",
-      "secondHolder": "Jatroviv",
       "secondTime": 17316,
-      "error": null
+      "secondHolder": "Jatroviv",
+      "error": null,
+      "authorTime": 17687
     },
     {
       "number": 154,
@@ -1691,9 +1844,10 @@
       "wrHolder": "tuduttuduu",
       "wrTime": 20027,
       "wrDate": "2025-05-31T23:24:11+00:00",
-      "secondHolder": "SkattaHg",
       "secondTime": 20438,
-      "error": null
+      "secondHolder": "SkattaHg",
+      "error": null,
+      "authorTime": 21547
     },
     {
       "number": 155,
@@ -1702,9 +1856,10 @@
       "wrHolder": "TarporTM",
       "wrTime": 11246,
       "wrDate": "2026-11-13T11:49:22+00:00",
-      "secondHolder": "sixumbr3lla.tm",
       "secondTime": 11354,
-      "error": null
+      "secondHolder": "sixumbr3lla.tm",
+      "error": null,
+      "authorTime": 11533
     },
     {
       "number": 156,
@@ -1713,9 +1868,10 @@
       "wrHolder": "Matigz",
       "wrTime": 17154,
       "wrDate": "2026-05-07T12:45:47+00:00",
-      "secondHolder": "BrenTM",
       "secondTime": 17208,
-      "error": null
+      "secondHolder": "BrenTM",
+      "error": null,
+      "authorTime": 17368
     },
     {
       "number": 157,
@@ -1724,9 +1880,10 @@
       "wrHolder": "Domme-kak",
       "wrTime": 22515,
       "wrDate": "2026-06-08T21:10:27+00:00",
-      "secondHolder": "tekinozgurr",
       "secondTime": 22957,
-      "error": null
+      "secondHolder": "tekinozgurr",
+      "error": null,
+      "authorTime": 23280
     },
     {
       "number": 158,
@@ -1735,9 +1892,10 @@
       "wrHolder": "Pepi..TM",
       "wrTime": 24281,
       "wrDate": "2026-02-07T17:40:43+00:00",
-      "secondHolder": "vKrnz",
       "secondTime": 24447,
-      "error": null
+      "secondHolder": "vKrnz",
+      "error": null,
+      "authorTime": 24787
     },
     {
       "number": 159,
@@ -1746,9 +1904,10 @@
       "wrHolder": "ToastDonut",
       "wrTime": 12848,
       "wrDate": "2026-02-24T21:28:41+00:00",
-      "secondHolder": "useinaimbot",
       "secondTime": 13050,
-      "error": null
+      "secondHolder": "useinaimbot",
+      "error": null,
+      "authorTime": 13821
     },
     {
       "number": 160,
@@ -1757,9 +1916,10 @@
       "wrHolder": "Manuu.TM",
       "wrTime": 12943,
       "wrDate": "2026-01-19T15:44:50+00:00",
-      "secondHolder": "Never.95",
       "secondTime": 12946,
-      "error": null
+      "secondHolder": "Never.95",
+      "error": null,
+      "authorTime": 13164
     },
     {
       "number": 161,
@@ -1768,9 +1928,10 @@
       "wrHolder": "zack2301",
       "wrTime": 20787,
       "wrDate": "2026-09-25T12:39:44+00:00",
-      "secondHolder": "Evq_n",
       "secondTime": 20840,
-      "error": null
+      "secondHolder": "Evq_n",
+      "error": null,
+      "authorTime": 21052
     },
     {
       "number": 162,
@@ -1779,9 +1940,10 @@
       "wrHolder": "ToastDonut",
       "wrTime": 15975,
       "wrDate": "2026-04-09T15:06:05+00:00",
-      "secondHolder": "kvscg",
       "secondTime": 15989,
-      "error": null
+      "secondHolder": "kvscg",
+      "error": null,
+      "authorTime": 16538
     },
     {
       "number": 163,
@@ -1790,9 +1952,10 @@
       "wrHolder": "Salin17",
       "wrTime": 17762,
       "wrDate": "2025-09-03T20:02:16+00:00",
-      "secondHolder": "IamZigge",
       "secondTime": 17908,
-      "error": null
+      "secondHolder": "IamZigge",
+      "error": null,
+      "authorTime": 17792
     },
     {
       "number": 164,
@@ -1801,9 +1964,10 @@
       "wrHolder": "WiIiam._.",
       "wrTime": 16216,
       "wrDate": "2025-08-15T16:21:21+00:00",
-      "secondHolder": "Robibouze",
       "secondTime": 16349,
-      "error": null
+      "secondHolder": "Robibouze",
+      "error": null,
+      "authorTime": 16506
     },
     {
       "number": 165,
@@ -1812,9 +1976,10 @@
       "wrHolder": "exvB1337",
       "wrTime": 19388,
       "wrDate": "2026-04-03T02:42:28+00:00",
-      "secondHolder": "MohirGreen",
       "secondTime": 19491,
-      "error": null
+      "secondHolder": "MohirGreen",
+      "error": null,
+      "authorTime": 19791
     },
     {
       "number": 166,
@@ -1823,9 +1988,10 @@
       "wrHolder": "Cyx-.",
       "wrTime": 14965,
       "wrDate": "2025-08-21T16:53:16+00:00",
-      "secondHolder": "DudeNamedAndy",
       "secondTime": 14981,
-      "error": null
+      "secondHolder": "DudeNamedAndy",
+      "error": null,
+      "authorTime": 15148
     },
     {
       "number": 167,
@@ -1834,9 +2000,10 @@
       "wrHolder": "Danifill",
       "wrTime": 14888,
       "wrDate": "2026-06-27T19:29:38+00:00",
-      "secondHolder": "nejcig",
       "secondTime": 14934,
-      "error": null
+      "secondHolder": "nejcig",
+      "error": null,
+      "authorTime": 15226
     },
     {
       "number": 168,
@@ -1845,9 +2012,10 @@
       "wrHolder": "Bobo247_",
       "wrTime": 16482,
       "wrDate": "2026-07-31T13:57:01+00:00",
-      "secondHolder": "CptSalmon",
       "secondTime": 16603,
-      "error": null
+      "secondHolder": "CptSalmon",
+      "error": null,
+      "authorTime": 16887
     },
     {
       "number": 169,
@@ -1856,9 +2024,10 @@
       "wrHolder": "Slidrz",
       "wrTime": 16778,
       "wrDate": "2026-09-05T12:55:16+00:00",
-      "secondHolder": "Suudo.",
       "secondTime": 16845,
-      "error": null
+      "secondHolder": "Suudo.",
+      "error": null,
+      "authorTime": 16898
     },
     {
       "number": 170,
@@ -1867,9 +2036,10 @@
       "wrHolder": "NablaTM",
       "wrTime": 17154,
       "wrDate": "2026-08-02T00:18:05+00:00",
-      "secondHolder": "Cfil777",
       "secondTime": 17204,
-      "error": null
+      "secondHolder": "Cfil777",
+      "error": null,
+      "authorTime": 17956
     },
     {
       "number": 171,
@@ -1878,9 +2048,10 @@
       "wrHolder": "Its_Cam.",
       "wrTime": 16221,
       "wrDate": "2026-05-22T20:05:52+00:00",
-      "secondHolder": "TAS...",
       "secondTime": 16233,
-      "error": null
+      "secondHolder": "TAS...",
+      "error": null,
+      "authorTime": 16504
     },
     {
       "number": 172,
@@ -1889,9 +2060,10 @@
       "wrHolder": "Huba.Bibi",
       "wrTime": 12742,
       "wrDate": "2026-01-19T18:53:26+00:00",
-      "secondHolder": "LucaSniperTrick",
       "secondTime": 12752,
-      "error": null
+      "secondHolder": "LucaSniperTrick",
+      "error": null,
+      "authorTime": 12817
     },
     {
       "number": 173,
@@ -1900,9 +2072,10 @@
       "wrHolder": "nejcig",
       "wrTime": 19655,
       "wrDate": "2025-08-30T21:39:34+00:00",
-      "secondHolder": "sid_sensei",
       "secondTime": 19692,
-      "error": null
+      "secondHolder": "sid_sensei",
+      "error": null,
+      "authorTime": 19781
     },
     {
       "number": 174,
@@ -1911,9 +2084,10 @@
       "wrHolder": "Wiz5914",
       "wrTime": 18734,
       "wrDate": "2025-11-27T06:13:03+00:00",
-      "secondHolder": "Makrellen...",
       "secondTime": 18848,
-      "error": null
+      "secondHolder": "Makrellen...",
+      "error": null,
+      "authorTime": 19152
     },
     {
       "number": 175,
@@ -1922,9 +2096,10 @@
       "wrHolder": "Choogzy",
       "wrTime": 24044,
       "wrDate": "2026-11-09T23:37:38+00:00",
-      "secondHolder": "tvmwfn",
       "secondTime": 24047,
-      "error": null
+      "secondHolder": "tvmwfn",
+      "error": null,
+      "authorTime": 24320
     },
     {
       "number": 176,
@@ -1933,9 +2108,10 @@
       "wrHolder": "Lucky-TM",
       "wrTime": 12591,
       "wrDate": "2025-09-07T14:24:47+00:00",
-      "secondHolder": "Hurkex_TM",
       "secondTime": 12598,
-      "error": null
+      "secondHolder": "Hurkex_TM",
+      "error": null,
+      "authorTime": 12628
     },
     {
       "number": 177,
@@ -1944,9 +2120,10 @@
       "wrHolder": "LeManuelet",
       "wrTime": 14011,
       "wrDate": "2025-09-13T13:48:39+00:00",
-      "secondHolder": "eColeye",
       "secondTime": 14530,
-      "error": null
+      "secondHolder": "eColeye",
+      "error": null,
+      "authorTime": 14835
     },
     {
       "number": 178,
@@ -1955,9 +2132,10 @@
       "wrHolder": "Volcaine777",
       "wrTime": 12589,
       "wrDate": "2026-05-23T04:29:33+00:00",
-      "secondHolder": "rgl--",
       "secondTime": 12749,
-      "error": null
+      "secondHolder": "rgl--",
+      "error": null,
+      "authorTime": 13394
     },
     {
       "number": 179,
@@ -1966,9 +2144,10 @@
       "wrHolder": "terahouska",
       "wrTime": 17265,
       "wrDate": "2026-07-11T11:42:40+00:00",
-      "secondHolder": "Weird-TM2022",
       "secondTime": 17278,
-      "error": null
+      "secondHolder": "Weird-TM2022",
+      "error": null,
+      "authorTime": 17391
     },
     {
       "number": 180,
@@ -1977,9 +2156,10 @@
       "wrHolder": "peanutsjorker",
       "wrTime": 18434,
       "wrDate": "2026-02-28T01:05:40+00:00",
-      "secondHolder": "dreadfull_me",
       "secondTime": 18508,
-      "error": null
+      "secondHolder": "dreadfull_me",
+      "error": null,
+      "authorTime": 18589
     },
     {
       "number": 181,
@@ -1988,9 +2168,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 15431,
       "wrDate": "2026-08-28T19:05:22+00:00",
-      "secondHolder": "MachrixTM",
       "secondTime": 15572,
-      "error": null
+      "secondHolder": "MachrixTM",
+      "error": null,
+      "authorTime": 15945
     },
     {
       "number": 182,
@@ -1999,9 +2180,10 @@
       "wrHolder": "MachrixTM",
       "wrTime": 17938,
       "wrDate": "2026-01-06T19:56:54+00:00",
-      "secondHolder": "Kunz..",
       "secondTime": 18005,
-      "error": null
+      "secondHolder": "Kunz..",
+      "error": null,
+      "authorTime": 18153
     },
     {
       "number": 183,
@@ -2010,9 +2192,10 @@
       "wrHolder": "Quinn22b1.",
       "wrTime": 16717,
       "wrDate": "2026-01-13T16:49:58+00:00",
-      "secondHolder": "Plombz",
       "secondTime": 16964,
-      "error": null
+      "secondHolder": "Plombz",
+      "error": null,
+      "authorTime": 16765
     },
     {
       "number": 184,
@@ -2021,9 +2204,10 @@
       "wrHolder": "TAS...",
       "wrTime": 17754,
       "wrDate": "2026-01-09T17:53:53+00:00",
-      "secondHolder": "Jam.TM",
       "secondTime": 17778,
-      "error": null
+      "secondHolder": "Jam.TM",
+      "error": null,
+      "authorTime": 17918
     },
     {
       "number": 185,
@@ -2032,9 +2216,10 @@
       "wrHolder": "TarporTM",
       "wrTime": 10923,
       "wrDate": "2026-04-19T09:42:20+00:00",
-      "secondHolder": "uelen.",
       "secondTime": 10968,
-      "error": null
+      "secondHolder": "uelen.",
+      "error": null,
+      "authorTime": 11024
     },
     {
       "number": 186,
@@ -2043,9 +2228,10 @@
       "wrHolder": "xluketx",
       "wrTime": 11895,
       "wrDate": "2026-01-15T00:07:10+00:00",
-      "secondHolder": "Yayeti223",
       "secondTime": 11968,
-      "error": null
+      "secondHolder": "Yayeti223",
+      "error": null,
+      "authorTime": 12095
     },
     {
       "number": 187,
@@ -2054,9 +2240,10 @@
       "wrHolder": "Tweapss",
       "wrTime": 7795,
       "wrDate": "2026-04-24T16:07:23+00:00",
-      "secondHolder": "xluketx",
       "secondTime": 7838,
-      "error": null
+      "secondHolder": "xluketx",
+      "error": null,
+      "authorTime": 7887
     },
     {
       "number": 188,
@@ -2065,9 +2252,10 @@
       "wrHolder": "Yerkling",
       "wrTime": 15900,
       "wrDate": "2026-05-22T10:14:56+00:00",
-      "secondHolder": "thiC.Rippjo",
       "secondTime": 15922,
-      "error": null
+      "secondHolder": "thiC.Rippjo",
+      "error": null,
+      "authorTime": 16065
     },
     {
       "number": 189,
@@ -2076,9 +2264,10 @@
       "wrHolder": "Overkilled2023",
       "wrTime": 10718,
       "wrDate": "2026-04-26T14:42:52+00:00",
-      "secondHolder": "BUXKSK_",
       "secondTime": 10786,
-      "error": null
+      "secondHolder": "BUXKSK_",
+      "error": null,
+      "authorTime": 10932
     },
     {
       "number": 190,
@@ -2087,9 +2276,10 @@
       "wrHolder": "humfreeee",
       "wrTime": 9604,
       "wrDate": "2026-02-03T03:48:34+00:00",
-      "secondHolder": "ailiei.",
       "secondTime": 9783,
-      "error": null
+      "secondHolder": "ailiei.",
+      "error": null,
+      "authorTime": 10262
     },
     {
       "number": 191,
@@ -2098,9 +2288,10 @@
       "wrHolder": "oskarrr-",
       "wrTime": 11286,
       "wrDate": "2026-03-03T22:23:10+00:00",
-      "secondHolder": "OskarTM",
       "secondTime": 11337,
-      "error": null
+      "secondHolder": "OskarTM",
+      "error": null,
+      "authorTime": 11588
     },
     {
       "number": 192,
@@ -2109,9 +2300,10 @@
       "wrHolder": "Serphal",
       "wrTime": 14293,
       "wrDate": "2026-10-29T07:29:13+00:00",
-      "secondHolder": "eebbi",
       "secondTime": 15028,
-      "error": null
+      "secondHolder": "eebbi",
+      "error": null,
+      "authorTime": 15918
     },
     {
       "number": 193,
@@ -2120,9 +2312,10 @@
       "wrHolder": "NitiN..",
       "wrTime": 9239,
       "wrDate": "2026-10-26T17:25:02+00:00",
-      "secondHolder": "KetchupDisliker",
       "secondTime": 9242,
-      "error": null
+      "secondHolder": "KetchupDisliker",
+      "error": null,
+      "authorTime": 9284
     },
     {
       "number": 194,
@@ -2131,9 +2324,10 @@
       "wrHolder": "KetchupDisliker",
       "wrTime": 9700,
       "wrDate": "2026-02-15T13:28:49+00:00",
-      "secondHolder": "BUXKSK_",
       "secondTime": 9778,
-      "error": null
+      "secondHolder": "BUXKSK_",
+      "error": null,
+      "authorTime": 9800
     },
     {
       "number": 195,
@@ -2142,9 +2336,10 @@
       "wrHolder": "Limelight-TM",
       "wrTime": 14605,
       "wrDate": "2026-05-13T02:16:55+00:00",
-      "secondHolder": "Yerkling",
       "secondTime": 14612,
-      "error": null
+      "secondHolder": "Yerkling",
+      "error": null,
+      "authorTime": 14627
     },
     {
       "number": 196,
@@ -2153,9 +2348,10 @@
       "wrHolder": "Patale_",
       "wrTime": 12612,
       "wrDate": "2026-02-26T19:36:45+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 12747,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 13099
     },
     {
       "number": 197,
@@ -2164,9 +2360,10 @@
       "wrHolder": "Lucylia_Rimes",
       "wrTime": 10278,
       "wrDate": "2026-02-25T09:01:48+00:00",
-      "secondHolder": "HUGH_JAN0S",
       "secondTime": 10483,
-      "error": null
+      "secondHolder": "HUGH_JAN0S",
+      "error": null,
+      "authorTime": 11672
     },
     {
       "number": 198,
@@ -2175,9 +2372,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 13826,
       "wrDate": "2026-08-28T20:00:41+00:00",
-      "secondHolder": "Abuk...",
       "secondTime": 13913,
-      "error": null
+      "secondHolder": "Abuk...",
+      "error": null,
+      "authorTime": 14311
     },
     {
       "number": 199,
@@ -2186,9 +2384,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 11735,
       "wrDate": "2026-08-28T20:02:23+00:00",
-      "secondHolder": "makkles",
       "secondTime": 11795,
-      "error": null
+      "secondHolder": "makkles",
+      "error": null,
+      "authorTime": 12072
     },
     {
       "number": 200,
@@ -2197,9 +2396,10 @@
       "wrHolder": "TRICKY_98",
       "wrTime": 8172,
       "wrDate": "2026-10-18T06:10:48+00:00",
-      "secondHolder": "rattarme23",
       "secondTime": 8194,
-      "error": null
+      "secondHolder": "rattarme23",
+      "error": null,
+      "authorTime": 8800
     },
     {
       "number": 201,
@@ -2208,9 +2408,10 @@
       "wrHolder": "Tekky..",
       "wrTime": 11485,
       "wrDate": "2026-08-23T15:11:29+00:00",
-      "secondHolder": "BUXKSK_",
       "secondTime": 11594,
-      "error": null
+      "secondHolder": "BUXKSK_",
+      "error": null,
+      "authorTime": 11704
     },
     {
       "number": 202,
@@ -2219,9 +2420,10 @@
       "wrHolder": "sweetjazz.",
       "wrTime": 11371,
       "wrDate": "2026-02-27T18:20:16+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 11515,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 11633
     },
     {
       "number": 203,
@@ -2230,9 +2432,10 @@
       "wrHolder": "KeboTM",
       "wrTime": 13274,
       "wrDate": "2026-07-31T15:14:30+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 13428,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 13610
     },
     {
       "number": 204,
@@ -2241,9 +2444,10 @@
       "wrHolder": "Yerkling",
       "wrTime": 12495,
       "wrDate": "2026-10-11T14:17:55+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 12680,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 13243
     },
     {
       "number": 205,
@@ -2252,9 +2456,10 @@
       "wrHolder": "JozoTm",
       "wrTime": 10248,
       "wrDate": "2026-07-26T12:11:06+00:00",
-      "secondHolder": "mrardaa",
       "secondTime": 10375,
-      "error": null
+      "secondHolder": "mrardaa",
+      "error": null,
+      "authorTime": 10691
     },
     {
       "number": 206,
@@ -2263,9 +2468,10 @@
       "wrHolder": "Yerkling",
       "wrTime": 13847,
       "wrDate": "2026-04-09T13:39:46+00:00",
-      "secondHolder": "N125-KittRoLe",
       "secondTime": 13983,
-      "error": null
+      "secondHolder": "N125-KittRoLe",
+      "error": null,
+      "authorTime": 14216
     },
     {
       "number": 207,
@@ -2274,9 +2480,10 @@
       "wrHolder": "OriginalCJM",
       "wrTime": 9162,
       "wrDate": "2026-10-21T12:38:39+00:00",
-      "secondHolder": "FABIXANDER",
       "secondTime": 9163,
-      "error": null
+      "secondHolder": "FABIXANDER",
+      "error": null,
+      "authorTime": 9548
     },
     {
       "number": 208,
@@ -2285,9 +2492,10 @@
       "wrHolder": "Razz3r_25",
       "wrTime": 15388,
       "wrDate": "2026-03-19T00:52:19+00:00",
-      "secondHolder": "TrixieTheGP",
       "secondTime": 15520,
-      "error": null
+      "secondHolder": "TrixieTheGP",
+      "error": null,
+      "authorTime": 15535
     },
     {
       "number": 209,
@@ -2296,9 +2504,10 @@
       "wrHolder": "FFrieza-_-",
       "wrTime": 19639,
       "wrDate": "2026-03-10T00:06:50+00:00",
-      "secondHolder": "rBallistic",
       "secondTime": 19964,
-      "error": null
+      "secondHolder": "rBallistic",
+      "error": null,
+      "authorTime": 20144
     },
     {
       "number": 210,
@@ -2307,9 +2516,10 @@
       "wrHolder": "NotAnEthanTM",
       "wrTime": 13834,
       "wrDate": "2026-03-12T03:00:05+00:00",
-      "secondHolder": "OokamiReizo",
       "secondTime": 13992,
-      "error": null
+      "secondHolder": "OokamiReizo",
+      "error": null,
+      "authorTime": 13848
     },
     {
       "number": 211,
@@ -2318,9 +2528,10 @@
       "wrHolder": "SSanoTM",
       "wrTime": 10964,
       "wrDate": "2026-04-03T12:58:07+00:00",
-      "secondHolder": "Lucylia_Rimes",
       "secondTime": 11022,
-      "error": null
+      "secondHolder": "Lucylia_Rimes",
+      "error": null,
+      "authorTime": 11275
     },
     {
       "number": 212,
@@ -2329,9 +2540,10 @@
       "wrHolder": "zack2301",
       "wrTime": 10275,
       "wrDate": "2026-12-04T06:26:55+00:00",
-      "secondHolder": "BVDDY-_-",
       "secondTime": 10425,
-      "error": null
+      "secondHolder": "BVDDY-_-",
+      "error": null,
+      "authorTime": 10543
     },
     {
       "number": 213,
@@ -2340,9 +2552,10 @@
       "wrHolder": "docky..",
       "wrTime": 10198,
       "wrDate": "2026-06-29T20:12:39+00:00",
-      "secondHolder": "Vendetta.95",
       "secondTime": 10220,
-      "error": null
+      "secondHolder": "Vendetta.95",
+      "error": null,
+      "authorTime": 10308
     },
     {
       "number": 214,
@@ -2351,9 +2564,10 @@
       "wrHolder": "Roquett",
       "wrTime": 13579,
       "wrDate": "2026-03-23T21:29:39+00:00",
-      "secondHolder": "KetchupDisliker",
       "secondTime": 13589,
-      "error": null
+      "secondHolder": "KetchupDisliker",
+      "error": null,
+      "authorTime": 13836
     },
     {
       "number": 215,
@@ -2362,9 +2576,10 @@
       "wrHolder": "grebgnuoyB",
       "wrTime": 21359,
       "wrDate": "2026-09-05T03:42:43+00:00",
-      "secondHolder": "rgl--",
       "secondTime": 21399,
-      "error": null
+      "secondHolder": "rgl--",
+      "error": null,
+      "authorTime": 21439
     },
     {
       "number": 216,
@@ -2373,9 +2588,10 @@
       "wrHolder": "Styx_on_osu",
       "wrTime": 11671,
       "wrDate": "2026-03-21T05:33:36+00:00",
-      "secondHolder": "Tv_king",
       "secondTime": 11824,
-      "error": null
+      "secondHolder": "Tv_king",
+      "error": null,
+      "authorTime": 11918
     },
     {
       "number": 217,
@@ -2384,9 +2600,10 @@
       "wrHolder": "sweetjazz.",
       "wrTime": 14548,
       "wrDate": "2026-03-18T18:29:16+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 14708,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 14728
     },
     {
       "number": 218,
@@ -2395,9 +2612,10 @@
       "wrHolder": "DeadlyTM.",
       "wrTime": 17608,
       "wrDate": "2026-08-08T04:50:54+00:00",
-      "secondHolder": "Deeko..",
       "secondTime": 17767,
-      "error": null
+      "secondHolder": "Deeko..",
+      "error": null,
+      "authorTime": 17790
     },
     {
       "number": 219,
@@ -2406,9 +2624,10 @@
       "wrHolder": "noname8886",
       "wrTime": 14715,
       "wrDate": "2026-08-28T13:44:15+00:00",
-      "secondHolder": "feitaan.",
       "secondTime": 14878,
-      "error": null
+      "secondHolder": "feitaan.",
+      "error": null,
+      "authorTime": 14988
     },
     {
       "number": 220,
@@ -2417,9 +2636,10 @@
       "wrHolder": "tuosep",
       "wrTime": 9802,
       "wrDate": "2026-08-23T15:33:39+00:00",
-      "secondHolder": "Vray_Z",
       "secondTime": 9831,
-      "error": null
+      "secondHolder": "Vray_Z",
+      "error": null,
+      "authorTime": 9898
     },
     {
       "number": 221,
@@ -2428,9 +2648,10 @@
       "wrHolder": "EvOxZz",
       "wrTime": 9775,
       "wrDate": "2026-10-23T17:27:26+00:00",
-      "secondHolder": "lcs62",
       "secondTime": 9901,
-      "error": null
+      "secondHolder": "lcs62",
+      "error": null,
+      "authorTime": 10045
     },
     {
       "number": 222,
@@ -2439,9 +2660,10 @@
       "wrHolder": "z7on",
       "wrTime": 17627,
       "wrDate": "2026-04-28T20:08:16+00:00",
-      "secondHolder": "mayu.ra",
       "secondTime": 17650,
-      "error": null
+      "secondHolder": "mayu.ra",
+      "error": null,
+      "authorTime": 17678
     },
     {
       "number": 223,
@@ -2450,9 +2672,10 @@
       "wrHolder": "Spacklewitt",
       "wrTime": 17440,
       "wrDate": "2026-03-26T06:44:49+00:00",
-      "secondHolder": "Duivenbroeder",
       "secondTime": 17504,
-      "error": null
+      "secondHolder": "Duivenbroeder",
+      "error": null,
+      "authorTime": 17700
     },
     {
       "number": 224,
@@ -2461,9 +2684,10 @@
       "wrHolder": "zee_A",
       "wrTime": 14255,
       "wrDate": "2026-08-29T09:15:30+00:00",
-      "secondHolder": "horsemeat.",
       "secondTime": 14376,
-      "error": null
+      "secondHolder": "horsemeat.",
+      "error": null,
+      "authorTime": 14394
     },
     {
       "number": 225,
@@ -2472,9 +2696,10 @@
       "wrHolder": "Pork_On_Wii",
       "wrTime": 9946,
       "wrDate": "2026-05-03T21:01:21+00:00",
-      "secondHolder": "kippys",
       "secondTime": 9950,
-      "error": null
+      "secondHolder": "kippys",
+      "error": null,
+      "authorTime": 10147
     },
     {
       "number": 226,
@@ -2483,9 +2708,10 @@
       "wrHolder": "Never.95",
       "wrTime": 11398,
       "wrDate": "2026-03-30T18:07:03+00:00",
-      "secondHolder": "Bio_Arcane",
       "secondTime": 11512,
-      "error": null
+      "secondHolder": "Bio_Arcane",
+      "error": null,
+      "authorTime": 11565
     },
     {
       "number": 227,
@@ -2494,9 +2720,10 @@
       "wrHolder": "abyss.TM",
       "wrTime": 10086,
       "wrDate": "2026-03-31T21:44:13+00:00",
-      "secondHolder": "Gabinou.",
       "secondTime": 10167,
-      "error": null
+      "secondHolder": "Gabinou.",
+      "error": null,
+      "authorTime": 10254
     },
     {
       "number": 228,
@@ -2505,9 +2732,10 @@
       "wrHolder": "abyss.TM",
       "wrTime": 10929,
       "wrDate": "2026-03-31T21:00:06+00:00",
-      "secondHolder": "Makrellen...",
       "secondTime": 10992,
-      "error": null
+      "secondHolder": "Makrellen...",
+      "error": null,
+      "authorTime": 11115
     },
     {
       "number": 229,
@@ -2516,9 +2744,10 @@
       "wrHolder": "Yerkling",
       "wrTime": 10308,
       "wrDate": "2026-10-09T22:54:55+00:00",
-      "secondHolder": "Haxed420",
       "secondTime": 10341,
-      "error": null
+      "secondHolder": "Haxed420",
+      "error": null,
+      "authorTime": 10934
     },
     {
       "number": 230,
@@ -2527,9 +2756,10 @@
       "wrHolder": "kippys",
       "wrTime": 15899,
       "wrDate": "2026-04-19T09:30:25+00:00",
-      "secondHolder": "Haxed420",
       "secondTime": 16184,
-      "error": null
+      "secondHolder": "Haxed420",
+      "error": null,
+      "authorTime": 16880
     },
     {
       "number": 231,
@@ -2538,9 +2768,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 17673,
       "wrDate": "2026-09-01T10:06:22+00:00",
-      "secondHolder": "btx0",
       "secondTime": 17741,
-      "error": null
+      "secondHolder": "btx0",
+      "error": null,
+      "authorTime": 18333
     },
     {
       "number": 232,
@@ -2549,9 +2780,10 @@
       "wrHolder": "Deredeld",
       "wrTime": 18364,
       "wrDate": "2026-05-26T16:48:20+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 18408,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 18512
     },
     {
       "number": 233,
@@ -2560,9 +2792,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 14007,
       "wrDate": "2026-08-29T20:31:06+00:00",
-      "secondHolder": "JarCrab",
       "secondTime": 14013,
-      "error": null
+      "secondHolder": "JarCrab",
+      "error": null,
+      "authorTime": 14342
     },
     {
       "number": 234,
@@ -2571,9 +2804,10 @@
       "wrHolder": "funky_TM",
       "wrTime": 12772,
       "wrDate": "2026-09-22T02:48:59+00:00",
-      "secondHolder": "P.E.X",
       "secondTime": 12790,
-      "error": null
+      "secondHolder": "P.E.X",
+      "error": null,
+      "authorTime": 12878
     },
     {
       "number": 235,
@@ -2582,9 +2816,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 15128,
       "wrDate": "2026-10-16T15:52:24+00:00",
-      "secondHolder": "HarrisonTT_",
       "secondTime": 15155,
-      "error": null
+      "secondHolder": "HarrisonTT_",
+      "error": null,
+      "authorTime": 15975
     },
     {
       "number": 236,
@@ -2593,9 +2828,10 @@
       "wrHolder": "oooogaming",
       "wrTime": 11983,
       "wrDate": "2026-08-06T12:46:04+00:00",
-      "secondHolder": "MrEngineerinGuy",
       "secondTime": 12228,
-      "error": null
+      "secondHolder": "MrEngineerinGuy",
+      "error": null,
+      "authorTime": 12273
     },
     {
       "number": 237,
@@ -2604,9 +2840,10 @@
       "wrHolder": "JohnDaVinci",
       "wrTime": 11474,
       "wrDate": "2026-08-27T03:00:33+00:00",
-      "secondHolder": "Rekcuting",
       "secondTime": 11574,
-      "error": null
+      "secondHolder": "Rekcuting",
+      "error": null,
+      "authorTime": 11656
     },
     {
       "number": 238,
@@ -2615,9 +2852,10 @@
       "wrHolder": "mnS__",
       "wrTime": 15704,
       "wrDate": "2026-07-11T15:38:56+00:00",
-      "secondHolder": "zmHz",
       "secondTime": 15778,
-      "error": null
+      "secondHolder": "zmHz",
+      "error": null,
+      "authorTime": 19667
     },
     {
       "number": 239,
@@ -2626,9 +2864,10 @@
       "wrHolder": "NoTeamM_",
       "wrTime": 17785,
       "wrDate": "2026-08-20T19:47:03+00:00",
-      "secondHolder": "Flopper_TM",
       "secondTime": 17804,
-      "error": null
+      "secondHolder": "Flopper_TM",
+      "error": null,
+      "authorTime": 17967
     },
     {
       "number": 240,
@@ -2637,9 +2876,10 @@
       "wrHolder": "wowbob123",
       "wrTime": 17774,
       "wrDate": "2026-07-29T20:24:48+00:00",
-      "secondHolder": "sauuceytm",
       "secondTime": 17786,
-      "error": null
+      "secondHolder": "sauuceytm",
+      "error": null,
+      "authorTime": 18074
     },
     {
       "number": 241,
@@ -2648,9 +2888,10 @@
       "wrHolder": "Bino-TM",
       "wrTime": 19030,
       "wrDate": "2026-07-28T17:20:56+00:00",
-      "secondHolder": "Avo44",
       "secondTime": 19198,
-      "error": null
+      "secondHolder": "Avo44",
+      "error": null,
+      "authorTime": 22956
     },
     {
       "number": 242,
@@ -2659,9 +2900,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 14073,
       "wrDate": "2026-11-27T20:12:13+00:00",
-      "secondHolder": "Florida_mAndrew",
       "secondTime": 14176,
-      "error": null
+      "secondHolder": "Florida_mAndrew",
+      "error": null,
+      "authorTime": 14472
     },
     {
       "number": 243,
@@ -2670,9 +2912,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 11580,
       "wrDate": "2026-08-28T21:21:29+00:00",
-      "secondHolder": "MaviSalam35",
       "secondTime": 11697,
-      "error": null
+      "secondHolder": "MaviSalam35",
+      "error": null,
+      "authorTime": 12010
     },
     {
       "number": 244,
@@ -2681,9 +2924,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 13285,
       "wrDate": "2026-08-28T21:52:26+00:00",
-      "secondHolder": "Rekcuting",
       "secondTime": 13302,
-      "error": null
+      "secondHolder": "Rekcuting",
+      "error": null,
+      "authorTime": 13688
     },
     {
       "number": 245,
@@ -2692,9 +2936,10 @@
       "wrHolder": "DarrahTM",
       "wrTime": 13265,
       "wrDate": "2026-08-23T12:53:53+00:00",
-      "secondHolder": "TalpX",
       "secondTime": 13447,
-      "error": null
+      "secondHolder": "TalpX",
+      "error": null,
+      "authorTime": 13585
     },
     {
       "number": 246,
@@ -2703,9 +2948,10 @@
       "wrHolder": "Bennixx_",
       "wrTime": 11654,
       "wrDate": "2026-08-23T11:49:22+00:00",
-      "secondHolder": "Lavadeamon",
       "secondTime": 11741,
-      "error": null
+      "secondHolder": "Lavadeamon",
+      "error": null,
+      "authorTime": 11804
     },
     {
       "number": 247,
@@ -2714,9 +2960,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 13871,
       "wrDate": "2026-08-28T22:01:01+00:00",
-      "secondHolder": "TwinsNaA",
       "secondTime": 13885,
-      "error": null
+      "secondHolder": "TwinsNaA",
+      "error": null,
+      "authorTime": 14364
     },
     {
       "number": 248,
@@ -2725,9 +2972,10 @@
       "wrHolder": "P.E.X",
       "wrTime": 14774,
       "wrDate": "2026-10-14T15:39:16+00:00",
-      "secondHolder": "kaspars.",
       "secondTime": 14847,
-      "error": null
+      "secondHolder": "kaspars.",
+      "error": null,
+      "authorTime": 15083
     },
     {
       "number": 249,
@@ -2736,9 +2984,10 @@
       "wrHolder": "Tep1c19",
       "wrTime": 13187,
       "wrDate": "2026-09-05T10:41:11+00:00",
-      "secondHolder": "Midnight.TM-_-",
       "secondTime": 14359,
-      "error": null
+      "secondHolder": "Midnight.TM-_-",
+      "error": null,
+      "authorTime": 13252
     },
     {
       "number": 250,
@@ -2747,9 +2996,10 @@
       "wrHolder": "Spartengamer",
       "wrTime": 15387,
       "wrDate": "2026-09-12T14:24:52+00:00",
-      "secondHolder": "Juphie",
       "secondTime": 15662,
-      "error": null
+      "secondHolder": "Juphie",
+      "error": null,
+      "authorTime": 15838
     },
     {
       "number": 251,
@@ -2758,9 +3008,10 @@
       "wrHolder": "Flopper_TM",
       "wrTime": 15113,
       "wrDate": "2026-12-04T21:13:37+00:00",
-      "secondHolder": "HanBolo",
       "secondTime": 15421,
-      "error": null
+      "secondHolder": "HanBolo",
+      "error": null,
+      "authorTime": 15647
     },
     {
       "number": 252,
@@ -2769,9 +3020,10 @@
       "wrHolder": "aconfusedsam",
       "wrTime": 12298,
       "wrDate": "2026-10-23T12:13:54+00:00",
-      "secondHolder": "Getsu..",
       "secondTime": 12315,
-      "error": null
+      "secondHolder": "Getsu..",
+      "error": null,
+      "authorTime": 12383
     },
     {
       "number": 253,
@@ -2780,9 +3032,10 @@
       "wrHolder": "Getsu..",
       "wrTime": 16082,
       "wrDate": "2026-09-26T14:55:03+00:00",
-      "secondHolder": "OwlsAreVeryCool",
       "secondTime": 16162,
-      "error": null
+      "secondHolder": "OwlsAreVeryCool",
+      "error": null,
+      "authorTime": 16222
     },
     {
       "number": 254,
@@ -2791,9 +3044,10 @@
       "wrHolder": "SneakyS14",
       "wrTime": 12721,
       "wrDate": "2026-11-07T14:29:58+00:00",
-      "secondHolder": "Feraligat_r",
       "secondTime": 12778,
-      "error": null
+      "secondHolder": "Feraligat_r",
+      "error": null,
+      "authorTime": 13008
     },
     {
       "number": 255,
@@ -2802,9 +3056,10 @@
       "wrHolder": "ef1o",
       "wrTime": 16924,
       "wrDate": "2026-10-11T11:50:50+00:00",
-      "secondHolder": "kalasieni",
       "secondTime": 17110,
-      "error": null
+      "secondHolder": "kalasieni",
+      "error": null,
+      "authorTime": 17317
     },
     {
       "number": 256,
@@ -2813,9 +3068,10 @@
       "wrHolder": "Avo44",
       "wrTime": 19535,
       "wrDate": "2026-11-01T06:57:53+00:00",
-      "secondHolder": "lioton",
       "secondTime": 20330,
-      "error": null
+      "secondHolder": "lioton",
+      "error": null,
+      "authorTime": 19018
     },
     {
       "number": 257,
@@ -2824,9 +3080,10 @@
       "wrHolder": "Swaffelini",
       "wrTime": 16743,
       "wrDate": "2026-10-08T17:45:52+00:00",
-      "secondHolder": "justacarrot_",
       "secondTime": 16967,
-      "error": null
+      "secondHolder": "justacarrot_",
+      "error": null,
+      "authorTime": 17429
     },
     {
       "number": 258,
@@ -2835,9 +3092,10 @@
       "wrHolder": "SunshineT.T",
       "wrTime": 19130,
       "wrDate": "2026-11-25T07:50:49+00:00",
-      "secondHolder": "B3RTEN",
       "secondTime": 19432,
-      "error": null
+      "secondHolder": "B3RTEN",
+      "error": null,
+      "authorTime": 19748
     },
     {
       "number": 259,
@@ -2846,9 +3104,10 @@
       "wrHolder": "iiCataclysmic",
       "wrTime": 14917,
       "wrDate": "2026-11-27T04:50:15+00:00",
-      "secondHolder": "ollo_25",
       "secondTime": 15702,
-      "error": null
+      "secondHolder": "ollo_25",
+      "error": null,
+      "authorTime": 15151
     },
     {
       "number": 260,
@@ -2857,9 +3116,10 @@
       "wrHolder": "Clemalb_",
       "wrTime": 26814,
       "wrDate": "2026-11-26T21:07:44+00:00",
-      "secondHolder": "yrolg",
       "secondTime": 27336,
-      "error": null
+      "secondHolder": "yrolg",
+      "error": null,
+      "authorTime": 26855
     },
     {
       "number": 261,
@@ -2868,9 +3128,10 @@
       "wrHolder": "Verezz",
       "wrTime": 17733,
       "wrDate": "2026-11-28T03:25:56+00:00",
-      "secondHolder": "GothMommyTM",
       "secondTime": 17885,
-      "error": null
+      "secondHolder": "GothMommyTM",
+      "error": null,
+      "authorTime": 18198
     },
     {
       "number": 262,
@@ -2879,9 +3140,10 @@
       "wrHolder": "ailiei.",
       "wrTime": 22037,
       "wrDate": "2026-11-28T11:38:19+00:00",
-      "secondHolder": "Lufwar",
       "secondTime": 22417,
-      "error": null
+      "secondHolder": "Lufwar",
+      "error": null,
+      "authorTime": 22068
     },
     {
       "number": 263,
@@ -2890,9 +3152,10 @@
       "wrHolder": "Yhomas_TM",
       "wrTime": 17386,
       "wrDate": "2026-11-29T01:20:50+00:00",
-      "secondHolder": "Verezz",
       "secondTime": 18245,
-      "error": null
+      "secondHolder": "Verezz",
+      "error": null,
+      "authorTime": 18386
     },
     {
       "number": 264,
@@ -2901,9 +3164,10 @@
       "wrHolder": "rattarme23",
       "wrTime": 13785,
       "wrDate": "2026-11-30T22:16:25+00:00",
-      "secondHolder": "DevvTM",
       "secondTime": 14179,
-      "error": null
+      "secondHolder": "DevvTM",
+      "error": null,
+      "authorTime": 14008
     },
     {
       "number": 265,
@@ -2912,9 +3176,10 @@
       "wrHolder": "RunnyMcGee",
       "wrTime": 17235,
       "wrDate": "2026-12-01T19:51:53+00:00",
-      "secondHolder": "Childish..",
       "secondTime": 17862,
-      "error": null
+      "secondHolder": "Childish..",
+      "error": null,
+      "authorTime": 16855
     },
     {
       "number": 266,
@@ -2923,9 +3188,10 @@
       "wrHolder": "daku..",
       "wrTime": 14625,
       "wrDate": "2026-12-01T19:30:16+00:00",
-      "secondHolder": "Feraligat_r",
       "secondTime": 14704,
-      "error": null
+      "secondHolder": "Feraligat_r",
+      "error": null,
+      "authorTime": 14770
     },
     {
       "number": 267,
@@ -2934,9 +3200,10 @@
       "wrHolder": "Getsu..",
       "wrTime": 19968,
       "wrDate": "2026-12-04T15:35:07+00:00",
-      "secondHolder": "KeboTM",
       "secondTime": 20122,
-      "error": null
+      "secondHolder": "KeboTM",
+      "error": null,
+      "authorTime": 19997
     },
     {
       "number": 268,
@@ -2945,9 +3212,10 @@
       "wrHolder": "Getsu..",
       "wrTime": 23231,
       "wrDate": "2026-12-04T16:59:38+00:00",
-      "secondHolder": "ollo_25",
       "secondTime": 23914,
-      "error": null
+      "secondHolder": "ollo_25",
+      "error": null,
+      "authorTime": 23581
     },
     {
       "number": 269,
@@ -2956,9 +3224,34 @@
       "wrHolder": "SweatySando",
       "wrTime": 18606,
       "wrDate": "2026-12-05T22:06:25+00:00",
-      "secondHolder": "matusem",
       "secondTime": 22038,
-      "error": null
+      "secondHolder": "matusem",
+      "error": null,
+      "authorTime": 18102
+    },
+    {
+      "number": 270,
+      "name": "Jump#270",
+      "uid": "vLNqWQKd8J1AUjH17sqzbVUFGig",
+      "wrHolder": "At0meTM",
+      "wrTime": 14517,
+      "wrDate": "2026-12-07T16:42:57+00:00",
+      "secondTime": 14713,
+      "secondHolder": "ollo_25",
+      "error": null,
+      "authorTime": 14913
+    },
+    {
+      "number": 271,
+      "name": "Jump#271",
+      "uid": "CQPjBhWeRE6mOUdZCwA65_zm78b",
+      "wrHolder": "Rals8",
+      "wrTime": 18708,
+      "wrDate": "2026-12-07T23:07:17+00:00",
+      "secondTime": 18953,
+      "secondHolder": "DodoForLife",
+      "error": null,
+      "authorTime": 19113
     }
   ]
 }
