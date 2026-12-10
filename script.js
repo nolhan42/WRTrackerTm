@@ -271,11 +271,9 @@ function authorTimeDiff(wr, AT){
   const loadedDif = AT - wr;
 
   if (loadedDif <= 0){
-    return "(+" + formatTime(-loadedDif) + ")"
-  } else if (loadedDif > 0){
-    return "(-" + formatTime(loadedDif) + ")"
+    return `<span style="color: red">(+${formatTime(-loadedDif)})</span>`;
   } else {
-    return null
+    return `<span style="color: blue">(-${formatTime(loadedDif)})</span>`;
   }
 }
 
