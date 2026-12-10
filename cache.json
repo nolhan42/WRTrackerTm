@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T14:13:27.425Z",
+  "lastUpdate": "2026-12-08T14:01:19.012Z",
   "maps": [
     {
       "number": 1,
@@ -1412,8 +1412,8 @@
       "wrHolder": "zulesTM",
       "wrTime": 13108,
       "wrDate": "2025-06-15T15:23:51+00:00",
+      "secondHolder": "tintin-81",
       "secondTime": 13134,
-      "secondHolder": "tintin81.",
       "error": null,
       "authorTime": 13335
     },
@@ -3225,33 +3225,7 @@
       "wrTime": 18606,
       "wrDate": "2026-12-05T22:06:25+00:00",
       "secondTime": 22038,
-      "secondHolder": "matusem",
-      "error": null,
-      "authorTime": 18102
-    },
-    {
-      "number": 270,
-      "name": "Jump#270",
-      "uid": "vLNqWQKd8J1AUjH17sqzbVUFGig",
-      "wrHolder": "At0meTM",
-      "wrTime": 14517,
-      "wrDate": "2026-12-07T16:42:57+00:00",
-      "secondTime": 14713,
-      "secondHolder": "ollo_25",
-      "error": null,
-      "authorTime": 14913
-    },
-    {
-      "number": 271,
-      "name": "Jump#271",
-      "uid": "CQPjBhWeRE6mOUdZCwA65_zm78b",
-      "wrHolder": "Rals8",
-      "wrTime": 18708,
-      "wrDate": "2026-12-07T23:07:17+00:00",
-      "secondTime": 18953,
-      "secondHolder": "DodoForLife",
-      "error": null,
-      "authorTime": 19113
+      "error": null
     }
   ]
 }
