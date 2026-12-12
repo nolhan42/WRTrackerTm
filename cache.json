@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11T19:05:10.162Z",
+  "lastUpdate": "2026-12-12T17:47:45.285Z",
   "maps": [
     {
       "number": 1,
@@ -1253,7 +1253,7 @@
       "number": 105,
       "name": "Jump#105",
       "uid": "a3v3MIB_2WLSn1oh2mDPH9vTukb",
-      "wrHolder": "cutecore.",
+      "wrHolder": "GIRLHELL1999",
       "wrTime": 14704,
       "wrDate": "2025-04-28T19:57:21+00:00",
       "secondHolder": "alxis7116",
@@ -3264,6 +3264,18 @@
       "secondTime": 22367,
       "error": null,
       "authorTime": 21852
+    },
+    {
+      "number": 273,
+      "name": "Jump#273",
+      "uid": "1cCVaTzsxRt3i4SguEMKl_KQEQg",
+      "wrHolder": "KeithClifton",
+      "wrTime": 14969,
+      "wrDate": "2026-12-11T01:38:15+00:00",
+      "secondHolder": "Mevns",
+      "secondTime": 15198,
+      "error": null,
+      "authorTime": 15091
     }
   ]
 }
