@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T09:12:14.090Z",
+  "lastUpdate": "2026-12-19T09:00:58.600Z",
   "maps": [
     {
       "number": 1,
@@ -2621,11 +2621,11 @@
       "number": 219,
       "name": "Jump#219",
       "uid": "xJTcvcV_8SOTx50dDOazi6Qja_g",
-      "wrHolder": "noname8886",
-      "wrTime": 14715,
-      "wrDate": "2026-08-28T13:44:15+00:00",
-      "secondHolder": "feitaan.",
-      "secondTime": 14878,
+      "wrHolder": "SneakyS14",
+      "wrTime": 14638,
+      "wrDate": "2026-12-18T09:39:53+00:00",
+      "secondHolder": "noname8886",
+      "secondTime": 14715,
       "error": null,
       "authorTime": 14988
     },
@@ -3300,6 +3300,30 @@
       "secondTime": 17769,
       "error": null,
       "authorTime": 9554
+    },
+    {
+      "number": 276,
+      "name": "Jump#276",
+      "uid": "ko2Vd8khkavryxVT0lrQ72ngWe2",
+      "wrHolder": "MADFACEMANN",
+      "wrTime": 5546,
+      "wrDate": "2026-12-18T22:37:14+00:00",
+      "secondHolder": "Bowbeau",
+      "secondTime": 5551,
+      "error": null,
+      "authorTime": 5565
+    },
+    {
+      "number": 277,
+      "name": "Jump#277",
+      "uid": "iaFm583PjzpGGuLjgo2oXg_CbA4",
+      "wrHolder": "daku..",
+      "wrTime": 16158,
+      "wrDate": "2026-12-18T17:18:18+00:00",
+      "secondHolder": "Rekcuting",
+      "secondTime": 16172,
+      "error": null,
+      "authorTime": 16252
     }
   ]
 }
