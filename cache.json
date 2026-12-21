@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20T09:06:17.501Z",
+  "lastUpdate": "2026-12-21T10:08:22.586Z",
   "maps": [
     {
       "number": 1,
@@ -1133,7 +1133,7 @@
       "number": 95,
       "name": "Jump#95",
       "uid": "kPeu0K_o9pS6KzVHcHKfU8qZoCj",
-      "wrHolder": "Never.95",
+      "wrHolder": "Richardshil",
       "wrTime": 10050,
       "wrDate": "2026-08-18T21:37:28+00:00",
       "secondHolder": "Vray_Z",
@@ -1916,7 +1916,7 @@
       "wrHolder": "Manuu.TM",
       "wrTime": 12943,
       "wrDate": "2026-01-19T15:44:50+00:00",
-      "secondHolder": "Never.95",
+      "secondHolder": "Richardshil",
       "secondTime": 12946,
       "error": null,
       "authorTime": 13164
@@ -2705,7 +2705,7 @@
       "number": 226,
       "name": "Jump#226",
       "uid": "fTmSPvM9xP9fxfTDEzWgpXsrKU8",
-      "wrHolder": "Never.95",
+      "wrHolder": "Richardshil",
       "wrTime": 11398,
       "wrDate": "2026-03-30T18:07:03+00:00",
       "secondHolder": "Bio_Arcane",
