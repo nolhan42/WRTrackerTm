@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-23T09:36:34.200Z",
+  "lastUpdate": "2026-12-24T09:52:40.836Z",
   "maps": [
     {
       "number": 1,
@@ -2645,11 +2645,11 @@
       "number": 221,
       "name": "Jump#221",
       "uid": "miTWCpQdtcT5NTVBo2Wbnaqbl6",
-      "wrHolder": "EvOxZz",
-      "wrTime": 9775,
-      "wrDate": "2026-10-23T17:27:26+00:00",
-      "secondHolder": "lcs62",
-      "secondTime": 9901,
+      "wrHolder": "binsky.",
+      "wrTime": 9670,
+      "wrDate": "2026-12-24T07:24:19+00:00",
+      "secondHolder": "EvOxZz",
+      "secondTime": 9775,
       "error": null,
       "authorTime": 10045
     },
@@ -3125,11 +3125,11 @@
       "number": 261,
       "name": "Jump#261",
       "uid": "NQqh51Zht6xgDM4aFh1MKAjLYSf",
-      "wrHolder": "Verezz",
-      "wrTime": 17733,
-      "wrDate": "2026-11-28T03:25:56+00:00",
-      "secondHolder": "GothMommyTM",
-      "secondTime": 17885,
+      "wrHolder": "xXStringShotXx",
+      "wrTime": 17672,
+      "wrDate": "2026-12-24T04:10:52+00:00",
+      "secondHolder": "Verezz",
+      "secondTime": 17733,
       "error": null,
       "authorTime": 18198
     },
@@ -3212,8 +3212,8 @@
       "wrHolder": "Getsu..",
       "wrTime": 23231,
       "wrDate": "2026-12-04T16:59:38+00:00",
-      "secondHolder": "ollo_25",
-      "secondTime": 23914,
+      "secondHolder": "Larstm",
+      "secondTime": 23448,
       "error": null,
       "authorTime": 23581
     },
