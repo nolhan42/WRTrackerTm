@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-26T09:28:23.491Z",
+  "lastUpdate": "2026-12-27T09:52:58.033Z",
   "maps": [
     {
       "number": 1,
@@ -3224,8 +3224,8 @@
       "wrHolder": "itaMto.",
       "wrTime": 17765,
       "wrDate": "2026-12-25T22:02:24+00:00",
-      "secondHolder": "matyplays0.tm",
-      "secondTime": 18171,
+      "secondHolder": "daku..",
+      "secondTime": 17910,
       "error": null,
       "authorTime": 18102
     },
@@ -3324,6 +3324,18 @@
       "secondTime": 16172,
       "error": null,
       "authorTime": 16252
+    },
+    {
+      "number": 278,
+      "name": "Jump#278",
+      "uid": "iAUxWWLT0i4SvPjVa2PENzrTCCl",
+      "wrHolder": "Getsu..",
+      "wrTime": 11044,
+      "wrDate": "2026-12-24T16:04:54+00:00",
+      "secondHolder": "Yuri.June",
+      "secondTime": 11157,
+      "error": null,
+      "authorTime": 11244
     }
   ]
 }
