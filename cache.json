@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T10:12:35.189Z",
+  "lastUpdate": "2027-01-01T10:43:01.742Z",
   "maps": [
     {
       "number": 1,
@@ -2897,11 +2897,11 @@
       "number": 242,
       "name": "Jump#242",
       "uid": "oB8WfU1AtpCIomeRgbEKUF555gi",
-      "wrHolder": "Olqzy",
-      "wrTime": 14001,
-      "wrDate": "2026-12-31T00:42:13+00:00",
-      "secondHolder": "Flopper....",
-      "secondTime": 14073,
+      "wrHolder": "Flopper....",
+      "wrTime": 13772,
+      "wrDate": "2026-12-31T14:18:36+00:00",
+      "secondHolder": "Olqzy",
+      "secondTime": 14001,
       "error": null,
       "authorTime": 14472
     },
